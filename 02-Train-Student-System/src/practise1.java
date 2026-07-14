@@ -3,39 +3,39 @@ import java.util.ArrayList;
 
 public class practise1 {
     public static void main(String[] args) {
-        //1.´´½¨¼¯ºÏµÄ¶ÔÏó
-        //·ºĞÍ£ºÏŞ¶¨¼¯ºÏÖĞ´æ´¢Êı¾İµÄÀàĞÍ
+        //1.åˆ›å»ºé›†åˆçš„å¯¹è±¡
+        //æ³›å‹ï¼šé™å®šé›†åˆä¸­å­˜å‚¨æ•°æ®çš„ç±»å‹
 
-        //´ËÊ±ÎÒÃÇ´´½¨µÄArrayListµÄ¶ÔÏó, ¶øArrayListÊÇJavaÒÑ¾­Ğ´ºÃµÄÒ»¸öÀà
-        //Õâ¸öÀàÔÚµ×²ã×öÁËÒ»Ğ©´¦Àí
-        //´òÓ¡¶ÔÏó²»ÊÇµØÖ·Öµ, ¶øÊÇ¼¯ºÏÖĞ´æ´¢Êı¾İÄÚÈİ
-        //ÔÚÕ¹Ê¾µÄÊ±ºò»áÄÃ[]°ÑËùÓĞµÄÊı¾İ½øĞĞ°ü¹ü
+        //æ­¤æ—¶æˆ‘ä»¬åˆ›å»ºçš„ArrayListçš„å¯¹è±¡, è€ŒArrayListæ˜¯Javaå·²ç»å†™å¥½çš„ä¸€ä¸ªç±»
+        //è¿™ä¸ªç±»åœ¨åº•å±‚åšäº†ä¸€äº›å¤„ç†
+        //æ‰“å°å¯¹è±¡ä¸æ˜¯åœ°å€å€¼, è€Œæ˜¯é›†åˆä¸­å­˜å‚¨æ•°æ®å†…å®¹
+        //åœ¨å±•ç¤ºçš„æ—¶å€™ä¼šæ‹¿[]æŠŠæ‰€æœ‰çš„æ•°æ®è¿›è¡ŒåŒ…è£¹
         ArrayList<String> list = new ArrayList<>();
 
-        //2.Ìí¼ÓÔªËØ
+        //2.æ·»åŠ å…ƒç´ 
         boolean result = list.add("aaa");//0
         list.add("bbb");//1
         list.add("ccc");//2
         list.add("ddd");//3
 
-        //3.É¾³ıÔªËØ
+        //3.åˆ é™¤å…ƒç´ 
         //System.out.println(result);
         //String str = list.remove(2);
         //System.out.println(str);
 
-        //4.ĞŞ¸ÄÔªËØ
+        //4.ä¿®æ”¹å…ƒç´ 
         /*
             String result = list.set(1, "ANDORXOR");
             System.out.println(result);
         */
 
-        //5.²éÑ¯ÔªËØ
+        //5.æŸ¥è¯¢å…ƒç´ 
         /*
             String s = list.get(1);
             System.out.println(s);
         */
 
-        //±éÀú
+        //éå†
         for (int i = 0; i < list.size(); i++) {
             String str = list.get(i);
             System.out.println(str);

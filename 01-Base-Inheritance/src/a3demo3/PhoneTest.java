@@ -2,10 +2,10 @@ package a3demo3;
 
 public class PhoneTest {
     public static void main(String[] args) {
-        //创建对象
+        //鍒涘缓瀵硅薄
         Phone p = new Phone("OPPO",3000);
 
-        //调用方法
+        //璋冪敤鏂规硶
         System.out.println(p.getBrand() + ", " + p.getPrice());
     }
 

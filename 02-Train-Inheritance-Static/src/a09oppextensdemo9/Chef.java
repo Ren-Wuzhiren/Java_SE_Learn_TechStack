@@ -3,7 +3,7 @@ package a09oppextensdemo9;
 public class Chef extends Employee{
     @Override
     public void work() {
-        System.out.println("³øÊ¦ÕıÔÚ³´²Ë");
+        System.out.println("å¨å¸ˆæ­£åœ¨ç‚’èœ");
     }
 
     public Chef() {

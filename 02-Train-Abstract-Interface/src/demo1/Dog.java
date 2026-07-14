@@ -11,12 +11,12 @@ public class Dog extends Animal implements Swim{
 
     @Override
     public void eat() {
-        System.out.println("¹·ÔÚ³Ô¹ÇÍ·");
+        System.out.println("ç‹—åœ¨åƒéª¨å¤´");
     }
 
     @Override
     public void swim() {
-        System.out.println("¹·ÅÙÊ½");
+        System.out.println("ç‹—åˆ¨å¼");
     }
 
 }

@@ -3,30 +3,30 @@ import java.util.Scanner;
 
 public class practise5 {
     public static void main(String[] args) {
-        //1.´´½¨¼¯ºÏ
+        //1.åˆ›å»ºé›†åˆ
         ArrayList<Student> list = new ArrayList<>();
 
-        //2.¼üÅÌÂ¼ÈëÑ§ÉúµÄĞÅÏ¢²¢Ìí¼Óµ½¼¯ºÏµ±ÖĞ
+        //2.é”®ç›˜å½•å…¥å­¦ç”Ÿçš„ä¿¡æ¯å¹¶æ·»åŠ åˆ°é›†åˆå½“ä¸­
         Scanner sc = new Scanner(System.in);
 
 
         for (int i = 0; i < 3; i++) {
             Student s = new Student();
 
-            System.out.println("ÇëÊäÈëÑ§ÉúĞÕÃû");
+            System.out.println("è¯·è¾“å…¥å­¦ç”Ÿå§“å");
             String name = sc.next();
-            System.out.println("ÇëÊäÈëÑ§ÉúÄêÁä");
+            System.out.println("è¯·è¾“å…¥å­¦ç”Ÿå¹´é¾„");
             int age = sc.nextInt();
 
-            //°ÑnameºÍage¸³Öµ¸øÑ§Éú¶ÔÏó
+            //æŠŠnameå’Œageèµ‹å€¼ç»™å­¦ç”Ÿå¯¹è±¡
             s.setName(name);
             s.setAge(age);
 
-            //°ÑÑ§Éú¶ÔÏóÌí¼Óµ½¼¯ºÏµ±ÖĞ
+            //æŠŠå­¦ç”Ÿå¯¹è±¡æ·»åŠ åˆ°é›†åˆå½“ä¸­
             list.add(s);
         }
 
-        //4.±éÀú¼¯ºÏ
+        //4.éå†é›†åˆ
         for (int i = 0; i < list.size(); i++) {
             Student stu = list.get(i);
             System.out.println(stu.getName() + " " + stu.getAge());

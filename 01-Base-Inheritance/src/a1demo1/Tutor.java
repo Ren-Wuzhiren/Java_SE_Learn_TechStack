@@ -10,6 +10,6 @@ public class Tutor extends Employee{
 
     @Override
     public void work() {
-        System.out.println("助教正在辅导学员");
+        System.out.println("鍔╂暀姝ｅ湪杈呭瀛﹀憳");
     }
 }

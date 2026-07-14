@@ -9,43 +9,43 @@ import java.util.function.Consumer;
 public class ListDemo1 {
     public static void main(String[] args) {
         /*
-            ListÏµÁĞ¼¯ºÏ¶ÀÓĞ·½·¨£º
+            Listç³»åˆ—é›†åˆç‹¬æœ‰æ–¹æ³•ï¼š
             void add(int index, E elem)
             E remove(int index)
             E set(int index, E elem)
             E get(int index)
         */
 
-        //1.´´½¨Ò»¸ö¼¯ºÏ
+        //1.åˆ›å»ºä¸€ä¸ªé›†åˆ
         List<String> list1 = new ArrayList<>();
 
-        //2.Ìí¼ÓÔªËØ
+        //2.æ·»åŠ å…ƒç´ 
         list1.add("111");
         list1.add("222");
         list1.add("333");
 
         System.out.println(list1);
 
-        //ÔÚ¼¯ºÏÖĞµÄÖ¸¶¨Î»ÖÃ²åÈëÖ¸¶¨ÔªËØ
-        //Ï¸½Ú£ºÔ­À´Ë÷ÒıÉÏµÄÔªËØ»áÒÀ´ÎÍùºóÒÆ
+        //åœ¨é›†åˆä¸­çš„æŒ‡å®šä½ç½®æ’å…¥æŒ‡å®šå…ƒç´ 
+        //ç»†èŠ‚ï¼šåŸæ¥ç´¢å¼•ä¸Šçš„å…ƒç´ ä¼šä¾æ¬¡å¾€åç§»
         list1.add(0, "000");
         System.out.println(list1);
 
-        //3.ĞŞ¸ÄÔªËØ
+        //3.ä¿®æ”¹å…ƒç´ 
         list1.set(2,"aaa");
         System.out.println(list1);
 
-        //4.»ñÈ¡ÔªËØ
+        //4.è·å–å…ƒç´ 
         String s1 = list1.get(2);
         System.out.println(s1);
 
         /*
-            ListÏµÁĞ¼¯ºÏ¶ÀÓĞ±éÀú·½Ê½£º
-            1.µü´úÆ÷
-            2.ÁĞ±íµü´úÆ÷
-            3.ÔöÇ¿for
-            4.Lambda±í´ïÊ½
-            5.ÆÕÍ¨forÑ­»·
+            Listç³»åˆ—é›†åˆç‹¬æœ‰éå†æ–¹å¼ï¼š
+            1.è¿­ä»£å™¨
+            2.åˆ—è¡¨è¿­ä»£å™¨
+            3.å¢å¼ºfor
+            4.Lambdaè¡¨è¾¾å¼
+            5.æ™®é€šforå¾ªç¯
         */
 
         List<String> list2 = new ArrayList<>();
@@ -53,7 +53,7 @@ public class ListDemo1 {
         list2.add("bbb");
         list2.add("ccc");
 
-        //1.µü´úÆ÷
+        //1.è¿­ä»£å™¨
         /*
             Iterator<String> it = list2.iterator();
             while(it.hasNext()){
@@ -62,21 +62,21 @@ public class ListDemo1 {
             }
         */
 
-        //2.ÔöÇ¿for
-        //ÏÂÃæµÄ±äÁ¿s£¬ÆäÊµ¾ÍÊÇÒ»¸öµÚÈı·½µÄ±äÁ¿¶øÒÑ
-        //ÔÚÑ­»·µÄ¹ı³ÌÖĞ£¬ÒÀ´Î±íÊ¾¼¯ºÏÖĞµÄÃ¿Ò»¸öÔªËØ
+        //2.å¢å¼ºfor
+        //ä¸‹é¢çš„å˜é‡sï¼Œå…¶å®å°±æ˜¯ä¸€ä¸ªç¬¬ä¸‰æ–¹çš„å˜é‡è€Œå·²
+        //åœ¨å¾ªç¯çš„è¿‡ç¨‹ä¸­ï¼Œä¾æ¬¡è¡¨ç¤ºé›†åˆä¸­çš„æ¯ä¸€ä¸ªå…ƒç´ 
 
         for(String s2 : list2){
             System.out.println(s2);
         }
 
-        //3.Lambda±í´ïÊ½
-        //forEach·½·¨µÄµ×²ãÆäÊµ¾ÍÊÇÒ»¸öÑ­»·±éÀú£¬ÒÀ´ÎµÃµ½¼¯ºÏÖĞµÄÃ¿Ò»¸öÔªËØ
-        //²¢°ÑÃ¿Ò»¸öÔªËØ´«µİ¸øÏÂÃæµÄaccept·½·¨
-        //accept·½·¨µÄĞÎ²Îs£¬ÒÔ´Ë±íÊ¾¼¯ºÏÖĞµÄÃ¿Ò»¸öÔªËØ
+        //3.Lambdaè¡¨è¾¾å¼
+        //forEachæ–¹æ³•çš„åº•å±‚å…¶å®å°±æ˜¯ä¸€ä¸ªå¾ªç¯éå†ï¼Œä¾æ¬¡å¾—åˆ°é›†åˆä¸­çš„æ¯ä¸€ä¸ªå…ƒç´ 
+        //å¹¶æŠŠæ¯ä¸€ä¸ªå…ƒç´ ä¼ é€’ç»™ä¸‹é¢çš„acceptæ–¹æ³•
+        //acceptæ–¹æ³•çš„å½¢å‚sï¼Œä»¥æ­¤è¡¨ç¤ºé›†åˆä¸­çš„æ¯ä¸€ä¸ªå…ƒç´ 
         list2.forEach(s3 -> System.out.println(s3));
 
-        //4.ÁĞ±íµü´úÆ÷
+        //4.åˆ—è¡¨è¿­ä»£å™¨
         ListIterator<String> it = list2.listIterator();
         while(it.hasNext()){
             String str = it.next();

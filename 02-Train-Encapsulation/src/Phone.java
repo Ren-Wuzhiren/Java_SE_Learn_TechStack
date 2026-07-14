@@ -1,13 +1,13 @@
 public class Phone {
-    //ÊôÐÔ
+    //å±žæ€§
 
     private String brand;
     private double price;
 
-    //Èç¹ûÎÒÃÇ×Ô¼ºÃ»ÓÐÐ´ÈÎºÎ¹¹Ôì·½·¨
-    //ÄÇÃ´ÐéÄâ»ú¸øÎÒÃÇ¼ÓÒ»¸ö¿Õ²Î¹¹Ôì·½·¨
+    //å¦‚æžœæˆ‘ä»¬è‡ªå·±æ²¡æœ‰å†™ä»»ä½•æž„é€ æ–¹æ³•
+    //é‚£ä¹ˆè™šæ‹Ÿæœºç»™æˆ‘ä»¬åŠ ä¸€ä¸ªç©ºå‚æž„é€ æ–¹æ³•
     public Phone(){
-        System.out.println("Ö´ÐÐÁËÃ´£¿");
+        System.out.println("æ‰§è¡Œäº†ä¹ˆï¼Ÿ");
     }
 
     public Phone(String brand, double price){
@@ -15,27 +15,27 @@ public class Phone {
         this.price = price;
     }
 
-    //Õë¶ÔÃ¿Ò»¸öË½ÓÐ»¯³ÉÔ±±äÁ¿£¬¶¼ÒªÌá¹©get·½·¨ºÍset·½·¨
-    //set£º¸ø³ÉÔ±±äÁ¿¸³Öµ
-    //get£º¶ÔÍâÌá¹©³ÉÔ±±äÁ¿µÄÖµ
+    //é’ˆå¯¹æ¯ä¸€ä¸ªç§æœ‰åŒ–æˆå‘˜å˜é‡ï¼Œéƒ½è¦æä¾›getæ–¹æ³•å’Œsetæ–¹æ³•
+    //setï¼šç»™æˆå‘˜å˜é‡èµ‹å€¼
+    //getï¼šå¯¹å¤–æä¾›æˆå‘˜å˜é‡çš„å€¼
 
     public void setBrand(String b){
         brand = b;
     }
 
-    //¶ÔÍâÌá¹©brandÊôÐÔ
+    //å¯¹å¤–æä¾›brandå±žæ€§
     public String getBrand(){
         return brand;
     }
 
     public void setPrice(double price){
-        //Shift + F6£º±íÊ¾ÐÞ¸ÄÒ»ÀàËùÓÐ±äÁ¿Ãû
+        //Shift + F6ï¼šè¡¨ç¤ºä¿®æ”¹ä¸€ç±»æ‰€æœ‰å˜é‡å
         if(price >= 9999 && price <= 18999){
-            //¾Ö²¿±äÁ¿£º±íÊ¾²âÊÔÀàÖÐµ÷ÓÃ·½·¨´«µÝ¹ýÀ´µÄÊý¾Ý
-            //µÈºÅ×ó±ß£º±íÊ¾³ÉÔ±Î»ÖÃµÄprice
+            //å±€éƒ¨å˜é‡ï¼šè¡¨ç¤ºæµ‹è¯•ç±»ä¸­è°ƒç”¨æ–¹æ³•ä¼ é€’è¿‡æ¥çš„æ•°æ®
+            //ç­‰å·å·¦è¾¹ï¼šè¡¨ç¤ºæˆå‘˜ä½ç½®çš„price
             this.price = price;
         }else{
-            System.out.println("Ã»ÓÐ¶ÔÓ¦¼ÛÎ»");
+            System.out.println("æ²¡æœ‰å¯¹åº”ä»·ä½");
         }
     }
 
@@ -44,10 +44,10 @@ public class Phone {
     }
 
     public void call(){
-        System.out.println("´òµç»°");
+        System.out.println("æ‰“ç”µè¯");
     }
 
     public void playGame(){
-        System.out.println("ÓÎÍæ");
+        System.out.println("æ¸¸çŽ©");
     }
 }

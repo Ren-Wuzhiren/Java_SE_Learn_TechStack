@@ -5,6 +5,6 @@ public interface Inter {
     public abstract void method();
 
     public default void show(){
-        System.out.println("½Ó¿Úµ±ÖĞµÄÄ¬ÈÏ·½·¨");
+        System.out.println("æ¥å£å½“ä¸­çš„é»˜è®¤æ–¹æ³•");
     }
 }

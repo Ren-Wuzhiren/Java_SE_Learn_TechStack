@@ -2,16 +2,16 @@ import java.util.StringJoiner;
 
 public class practise16 {
     public static void main(String[] args) {
-        //1.创建一个对象，并指定中间的间隔符号
+        //1.鍒涘缓涓�涓璞★紝骞舵寚瀹氫腑闂寸殑闂撮殧绗﹀彿
         StringJoiner sj = new StringJoiner(",","[","]");
 
-        //2.添加元素
+        //2.娣诲姞鍏冪礌
         sj.add("aaa").add("bbb").add("ccc");
         int len = sj.length();
         String str = sj.toString();
 
 
-        //3.打印结果
+        //3.鎵撳嵃缁撴灉
         System.out.println(sj);//[aaa,bbb,ccc]
         System.out.println(len);//15
         System.out.println(str);//[aaa,bbb,ccc]

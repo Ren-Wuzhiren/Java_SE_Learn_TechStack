@@ -2,29 +2,29 @@ import java.util.Scanner;
 
 public class practise4 {
     public static void main(String[] args) {
-        /*ÒÑÖªÓÃ»§ÃûºÍÃÜÂë£¬ÇëÓÃ³ÌĞòÊµÏÖÄ£ÄâÓÃ»§µÇÂ¼¡£
-        ×Ü¹²¸øÈı´Î»ú»á£¬µÇÂ¼Ö®ºó£¬¸ø³öÏàÓ¦µÄÌáÊ¾*/
+        /*å·²çŸ¥ç”¨æˆ·åå’Œå¯†ç ï¼Œè¯·ç”¨ç¨‹åºå®ç°æ¨¡æ‹Ÿç”¨æˆ·ç™»å½•ã€‚
+        æ€»å…±ç»™ä¸‰æ¬¡æœºä¼šï¼Œç™»å½•ä¹‹åï¼Œç»™å‡ºç›¸åº”çš„æç¤º*/
 
-        //¶¨Òå2¸ö±äÁ¿¼ÇÂ¼ÕıÈ·ÓÃ»§ÃûºÍÃÜÂë
+        //å®šä¹‰2ä¸ªå˜é‡è®°å½•æ­£ç¡®ç”¨æˆ·åå’Œå¯†ç 
         String rightUsername = "Cupcakke";
         String rightPsw = "36584";
 
 
-        //¼üÅÌÂ¼ÈëÓÃ»§ÃûºÍÃÜÂë
+        //é”®ç›˜å½•å…¥ç”¨æˆ·åå’Œå¯†ç 
         for (int i = 0; i < 3; i++) {
             Scanner sc1 = new Scanner(System.in);
-            System.out.println("ÇëÊäÈëÓÃ»§Ãû£º");
+            System.out.println("è¯·è¾“å…¥ç”¨æˆ·åï¼š");
             String username = sc1.next();
-            System.out.println("ÇëÊäÈëÃÜÂë£º");
+            System.out.println("è¯·è¾“å…¥å¯†ç ï¼š");
             String psw = sc1.next();
 
             if(username.equals(rightUsername) && psw.equals(rightPsw)){
-                System.out.println("µÇÂ¼³É¹¦");
+                System.out.println("ç™»å½•æˆåŠŸ");
             }else{
                 if(i == 2){
-                    System.out.println("ÕËºÅ" + username + "±»Ëø¶¨");
+                    System.out.println("è´¦å·" + username + "è¢«é”å®š");
                 }else{
-                    System.out.println("ÃÜÂë´íÎó£¬Çë¼ì²éÃÜÂëºÍÓÃ»§Ãû£¬" + "»¹Ê£" + (2-i) + "´Î»ú»á");
+                    System.out.println("å¯†ç é”™è¯¯ï¼Œè¯·æ£€æŸ¥å¯†ç å’Œç”¨æˆ·åï¼Œ" + "è¿˜å‰©" + (2-i) + "æ¬¡æœºä¼š");
                 }
             }
         }

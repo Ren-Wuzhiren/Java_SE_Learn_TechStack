@@ -2,8 +2,8 @@ package demo1;
 
 public class Test {
     public static void main(String[] args) {
-        //创建对象
-        Frog f = new Frog("小绿",1);
+        //鍒涘缓瀵硅薄
+        Frog f = new Frog("灏忕豢",1);
         System.out.println(f.getName() + ", " + f.getAge());
         f.drinkWater();
         f.eat();

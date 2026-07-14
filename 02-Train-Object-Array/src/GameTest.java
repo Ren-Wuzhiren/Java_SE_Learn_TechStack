@@ -1,26 +1,26 @@
 public class GameTest {
     public static void main(String[] args) {
-        //´´½¨½ÇÉ«1
-        Role r1 = new Role("Vagina", 100, 'Å®');
-        //´´½¨½ÇÉ«2
-        Role r2 = new Role("Pussy", 100, 'Å®');
+        //åˆ›å»ºè§’è‰²1
+        Role r1 = new Role("Vagina", 100, 'å¥³');
+        //åˆ›å»ºè§’è‰²2
+        Role r2 = new Role("Pussy", 100, 'å¥³');
 
-        //3.¿ªÊ¼¸ñ¶· »ØºÏÖÆ
+        //3.å¼€å§‹æ ¼æ–— å›åˆåˆ¶
         r1.showRoleInfo();
         r2.showRoleInfo();
 
         while(true){
-            //r1¹¥»÷r2
+            //r1æ”»å‡»r2
             r1.attack(r2);
             if(r2.getBlood() == 0){
-                System.out.println(r1.getName() + " K.OÁË " + r2.getName());
+                System.out.println(r1.getName() + " K.Oäº† " + r2.getName());
                 break;
             }
 
-            //r2¹¥»÷r1
+            //r2æ”»å‡»r1
             r2.attack(r1);
             if(r1.getBlood() == 0){
-                System.out.println(r2.getName() + " K.OÁË " + r1.getName());
+                System.out.println(r2.getName() + " K.Oäº† " + r1.getName());
                 break;
             }
         }

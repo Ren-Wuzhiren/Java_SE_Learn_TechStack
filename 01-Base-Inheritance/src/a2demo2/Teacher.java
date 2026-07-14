@@ -3,7 +3,7 @@ package a2demo2;
 public class Teacher extends tlias{
     private String Department;
     public void publishForm(){
-        System.out.println("发布问题");
+        System.out.println("鍙戝竷闂");
     }
 
     public Teacher() {

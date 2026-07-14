@@ -1,26 +1,26 @@
 public class Practise7_2 {
     public static void main(String[] args) {
-        //ÅĞ¶Ï101~200Ö®¼äÓĞ¶àÉÙ¸öËØÊı£¬²¢Êä³öËùÓĞËØÊı¡£
+        //åˆ¤æ–­101~200ä¹‹é—´æœ‰å¤šå°‘ä¸ªç´ æ•°ï¼Œå¹¶è¾“å‡ºæ‰€æœ‰ç´ æ•°ã€‚
 
-        //Ë¼Â·1
+        //æ€è·¯1
         int count = 0;
         for (int i = 101; i <200 ; i++) {
             boolean flag = true;
             for (int j = 2; j < i; j++) {
-                //j:2~99Ö®¼äµÄÃ¿Ò»¸öÊı×Ö
+                //j:2~99ä¹‹é—´çš„æ¯ä¸€ä¸ªæ•°å­—
                 if(i % j == 0){
                     flag = false;
-                    //Ìø³öÄÚ²ãÑ­»·
+                    //è·³å‡ºå†…å±‚å¾ªç¯
                     break;
                 }
 
             }
             if(flag){
-                System.out.println("µ±Ç°Êı×Ö" + i + "ÊÇÖÊÊı");
+                System.out.println("å½“å‰æ•°å­—" + i + "æ˜¯è´¨æ•°");
                 count++;
             }
         }
 
-        System.out.println("Ò»¹²ÓĞ" + count + "¸öÖÊÊı");
+        System.out.println("ä¸€å…±æœ‰" + count + "ä¸ªè´¨æ•°");
     }
 }

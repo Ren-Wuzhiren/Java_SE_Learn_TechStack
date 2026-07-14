@@ -4,25 +4,25 @@ import java.util.TreeSet;
 
 public class TreeSetDemo3 {
     public static void main(String[] args) {
-        //±È½ÏÆ÷comparatorÓÃ·¨£º
+        //æ¯”è¾ƒå™¨comparatorç”¨æ³•ï¼š
 
-        //´´½¨¼¯ºÏ
+        //åˆ›å»ºé›†åˆ
         TreeSet<String> ts = new TreeSet<>((o1, o2) -> {
-                //o1£ºµ±Ç°ÒªÌí¼ÓµÄÔªËØ
-                //o2£ºÒÑ¾­ÒÑ¾­ÔÚºìºÚÊ÷´æÔÚµÄÔªËØ
+                //o1ï¼šå½“å‰è¦æ·»åŠ çš„å…ƒç´ 
+                //o2ï¼šå·²ç»å·²ç»åœ¨çº¢é»‘æ ‘å­˜åœ¨çš„å…ƒç´ 
                 int i = o1.length() - o2.length();
                 i = i == 0 ? 0 : i;
                 return i;
             }
         );
 
-        //Ìí¼ÓÔªËØ
+        //æ·»åŠ å…ƒç´ 
         ts.add("t+pazolite");
         ts.add("aoi");
         ts.add("laur");
         ts.add("chroma");
 
-        //´òÓ¡ÔªËØ
+        //æ‰“å°å…ƒç´ 
         System.out.println(ts);
     }
 }

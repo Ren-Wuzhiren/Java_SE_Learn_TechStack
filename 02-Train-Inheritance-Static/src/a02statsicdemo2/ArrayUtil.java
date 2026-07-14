@@ -1,13 +1,13 @@
 package a02statsicdemo2;
 
 public class ArrayUtil {
-    //Ë½ÓĞ»¯¹¹Ôì·½·¨
-    //Ä¿µÄ£ºÎªÁË²»ÈÃÍâ½ç´´½¨ËûµÄ¶ÔÏó
+    //ç§æœ‰åŒ–æ„é€ æ–¹æ³•
+    //ç›®çš„ï¼šä¸ºäº†ä¸è®©å¤–ç•Œåˆ›å»ºä»–çš„å¯¹è±¡
     private ArrayUtil(){
 
     }
 
-    //ĞèÒª¶¨ÒåÎª¾²Ì¬µÄ, ·½±ãµ÷ÓÃ
+    //éœ€è¦å®šä¹‰ä¸ºé™æ€çš„, æ–¹ä¾¿è°ƒç”¨
     public static String printArr(int[] arr){
         StringBuilder sb = new StringBuilder();
         sb.append("[");

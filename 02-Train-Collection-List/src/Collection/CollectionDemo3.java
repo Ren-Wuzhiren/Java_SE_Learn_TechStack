@@ -6,7 +6,7 @@ import java.util.Iterator;
 
 public class CollectionDemo3 {
     public static void main(String[] args) {
-        //1.»ñÈ¡µü´úÆ÷£¬´´½¨¶ÔÏó
+        //1.è·å–è¿­ä»£å™¨ï¼Œåˆ›å»ºå¯¹è±¡
         Collection<String> coll = new ArrayList<>();
 
         coll.add("the");
@@ -14,7 +14,7 @@ public class CollectionDemo3 {
         coll.add("taught");
         coll.add("me");
 
-        //2.µü´úÆ÷±éÀú
+        //2.è¿­ä»£å™¨éå†
         Iterator<String> it = coll.iterator();
 
         while(it.hasNext()){

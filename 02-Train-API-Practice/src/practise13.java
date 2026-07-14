@@ -1,26 +1,26 @@
 public class practise13 {
     public static void main(String[] args) {
-        //1.´´½¨¶ÔÏó
-        StringBuilder stringBuilder = new StringBuilder("ºº×Ö");
+        //1.åˆ›å»ºå¯¹è±¡
+        StringBuilder stringBuilder = new StringBuilder("æ±‰å­—");
 
-        //2.Ìí¼ÓÔªËØ
+        //2.æ·»åŠ å…ƒç´ 
         /*
             stringBuilder.append(1);
             stringBuilder.append(2.3);
             stringBuilder.append(true);
         */
 
-        //·´×ª
+        //åè½¬
         stringBuilder.reverse();
 
-        //»ñÈ¡³¤¶È
+        //è·å–é•¿åº¦
         int len = stringBuilder.length();
         System.out.println(len);
 
-        //´òÓ¡
-        //ÆÕ¼°£ºÒòÎªStringBuilderÊÇJavaÒÑ¾­Ğ´ºÃµÄÀà
-        //javaÔÚµ×²ã¶ÔËû×öÁËÒ»Ğ©ÌØÊâ´¦Àí
-        //´òÓ¡¶ÔÏó²»ÊÇµØÖ·¶øÊÇÊôĞÔÖµ
+        //æ‰“å°
+        //æ™®åŠï¼šå› ä¸ºStringBuilderæ˜¯Javaå·²ç»å†™å¥½çš„ç±»
+        //javaåœ¨åº•å±‚å¯¹ä»–åšäº†ä¸€äº›ç‰¹æ®Šå¤„ç†
+        //æ‰“å°å¯¹è±¡ä¸æ˜¯åœ°å€è€Œæ˜¯å±æ€§å€¼
         System.out.println(stringBuilder);
 
     }

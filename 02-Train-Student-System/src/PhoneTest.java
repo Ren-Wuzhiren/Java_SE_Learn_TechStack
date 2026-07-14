@@ -3,52 +3,52 @@ import java.util.ArrayList;
 public class PhoneTest {
     public static void main(String[] args) {
         /*
-            ĞèÇó:
-            ¶¨Òå Javabean Àà£ºPhone
-            Phone ÊôĞÔ£ºÆ·ÅÆ£¬¼Û¸ñ¡£
-            main ·½·¨ÖĞ¶¨ÒåÒ»¸ö¼¯ºÏ£¬´æÈëÈı¸öÊÖ»ú¶ÔÏó¡£
-            ·Ö±ğÎª£ºĞ¡Ã×£¬1000¡£Æ»¹û£¬8000¡£´¸×Ó 2999¡£
-            ¶¨ÒåÒ»¸ö·½·¨£¬½«¼Û¸ñµÍÓÚ 3000 µÄÊÖ»úĞÅÏ¢·µ»Ø¡£
+            éœ€æ±‚:
+            å®šä¹‰ Javabean ç±»ï¼šPhone
+            Phone å±æ€§ï¼šå“ç‰Œï¼Œä»·æ ¼ã€‚
+            main æ–¹æ³•ä¸­å®šä¹‰ä¸€ä¸ªé›†åˆï¼Œå­˜å…¥ä¸‰ä¸ªæ‰‹æœºå¯¹è±¡ã€‚
+            åˆ†åˆ«ä¸ºï¼šå°ç±³ï¼Œ1000ã€‚è‹¹æœï¼Œ8000ã€‚é”¤å­ 2999ã€‚
+            å®šä¹‰ä¸€ä¸ªæ–¹æ³•ï¼Œå°†ä»·æ ¼ä½äº 3000 çš„æ‰‹æœºä¿¡æ¯è¿”å›ã€‚
         */
 
-        //1.´´½¨¼¯ºÏ¶ÔÏó
+        //1.åˆ›å»ºé›†åˆå¯¹è±¡
         ArrayList<Phone> list = new ArrayList<>();
 
-        //2.´´½¨ÊÖ»úµÄ¶ÔÏó
-        Phone p1 = new Phone("Ğ¡Ã×",1000);
-        Phone p2 = new Phone("Æ»¹û",8000);
-        Phone p3 = new Phone("´¸×Ó",2999);
+        //2.åˆ›å»ºæ‰‹æœºçš„å¯¹è±¡
+        Phone p1 = new Phone("å°ç±³",1000);
+        Phone p2 = new Phone("è‹¹æœ",8000);
+        Phone p3 = new Phone("é”¤å­",2999);
 
-        //3.Ìí¼ÓÊı¾İ
+        //3.æ·»åŠ æ•°æ®
         list.add(p1);
         list.add(p2);
         list.add(p3);
 
-        //4.µ÷ÓÃ·½·¨
+        //4.è°ƒç”¨æ–¹æ³•
         ArrayList<Phone> phoneInfoList = getPhoneInfo(list);
 
-        //5.±éÀú¼¯ºÏ
+        //5.éå†é›†åˆ
         for (int i = 0; i < phoneInfoList.size(); i++) {
             Phone phone = phoneInfoList.get(i);
             System.out.println(phone.getBrand() + ", " + phone.getPrice());
         }
     }
 
-    //Èç¹ûÎÒÃÇÒª·µ»Ø¶à¸öÊı¾İ, ¿ÉÒÔ°ÑÕâĞ©Êı¾İÏÈ·Åµ½Ò»¸öÈİÆ÷µ±ÖĞ, ÔÙ°ÑÈİÆ÷·µ»Ø
+    //å¦‚æœæˆ‘ä»¬è¦è¿”å›å¤šä¸ªæ•°æ®, å¯ä»¥æŠŠè¿™äº›æ•°æ®å…ˆæ”¾åˆ°ä¸€ä¸ªå®¹å™¨å½“ä¸­, å†æŠŠå®¹å™¨è¿”å›
     public static ArrayList<Phone> getPhoneInfo(ArrayList<Phone> list){
-        //¶¨ÒåÒ»¸ö¼¯ºÏÓÃÓÚ´æ´¢¼Û¸ñµÍÓÚ3000µÄÊÖ»ú¶ÔÏó
+        //å®šä¹‰ä¸€ä¸ªé›†åˆç”¨äºå­˜å‚¨ä»·æ ¼ä½äº3000çš„æ‰‹æœºå¯¹è±¡
         ArrayList<Phone> resultlist = new ArrayList<>();
-        //±éÀú¼¯ºÏ
+        //éå†é›†åˆ
         for (int i = 0; i < list.size(); i++) {
             Phone p = list.get(i);
             int price = p.getPrice();
-            //Èç¹ûµ±Ç°ÊÖ»úµÄ¼Û¸ñµÍÓÚ3000, ÄÇÃ´¾Í°ÑÊÖ»ú¶ÔÏóÌí¼Óµ½resultlistÖĞ
+            //å¦‚æœå½“å‰æ‰‹æœºçš„ä»·æ ¼ä½äº3000, é‚£ä¹ˆå°±æŠŠæ‰‹æœºå¯¹è±¡æ·»åŠ åˆ°resultlistä¸­
             if (price < 3000) {
                 resultlist.add(p);
             }
         }
 
-        //·µ»Øresultlist 
+        //è¿”å›resultlist 
         return resultlist;
     }
 }

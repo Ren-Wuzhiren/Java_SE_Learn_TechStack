@@ -3,64 +3,64 @@ import java.util.Scanner;
 public class practise9 {
     public static void main(String[] args) {
         /*
-            °Ñ2135±ä³É£ºÁã°ÛÁãÊ°ÁãÍò·¡ÇªÒ¼°ÛÈþÊ°ÎéÔª
-            °Ñ789±ä³É£ºÁã°ÛÁãÊ°ÁãÍòÁãÇªÆâ°Û°ÆÊ°¾ÁÔª
+            æŠŠ2135å˜æˆï¼šé›¶ä½°é›¶æ‹¾é›¶ä¸‡è´°ä»Ÿå£¹ä½°åæ‹¾ä¼å…ƒ
+            æŠŠ789å˜æˆï¼šé›¶ä½°é›¶æ‹¾é›¶ä¸‡é›¶ä»ŸæŸ’ä½°æŒæ‹¾çŽ–å…ƒ
         */
         int money;
         Scanner scanner = new Scanner(System.in);
-        System.out.println("ÇëÂ¼ÈëÒ»¸ö½ð¶î");
+        System.out.println("è¯·å½•å…¥ä¸€ä¸ªé‡‘é¢");
         money = scanner.nextInt();
         while(true){
             if (money >= 0 && money <= 9999999) {
                 break;
             }else{
-                System.out.println("½ð¶îÎÞÐ§");
+                System.out.println("é‡‘é¢æ— æ•ˆ");
             }
         }
 
-        //¶¨Òå±äÁ¿±íÊ¾Ç®µÄ´óÐ´
+        //å®šä¹‰å˜é‡è¡¨ç¤ºé’±çš„å¤§å†™
         String moneyStr = "";
         while(true){
-            //´ÓÓÒÖÁ×ó»ñÈ¡Êý¾Ý£¬ÓÒ²àÊÇ¸öÎ»
+            //ä»Žå³è‡³å·¦èŽ·å–æ•°æ®ï¼Œå³ä¾§æ˜¯ä¸ªä½
             int ge = money % 10;
             String capitalNumber = getCapitalNumber(ge);
 
-            //°Ñ×ª»»ºóµÄ´óÐ´Æ´½Óµ½strÀï
+            //æŠŠè½¬æ¢åŽçš„å¤§å†™æ‹¼æŽ¥åˆ°stré‡Œ
             moneyStr = capitalNumber + moneyStr;
 
-            //È¥µô¸Õ¸Õ»ñÈ¡µÄÊý¾Ý
+            //åŽ»æŽ‰åˆšåˆšèŽ·å–çš„æ•°æ®
             money = money / 10;
-            //Èç¹ûÊý×ÖÉÏÃ¿Ò»Î»»ñÈ¡µ½£¬money¼ÇÂ¼Îª0£¬Ñ­»·½áÊø
+            //å¦‚æžœæ•°å­—ä¸Šæ¯ä¸€ä½èŽ·å–åˆ°ï¼Œmoneyè®°å½•ä¸º0ï¼Œå¾ªçŽ¯ç»“æŸ
             if(money == 0){
                 break;
             }
         }
 
-        //3.ÔÚÇ°Ãæ²¹0£¬²¹Æë7Î»
-        //count¼ÇÂ¼²¹0µÄ¸öÊý
+        //3.åœ¨å‰é¢è¡¥0ï¼Œè¡¥é½7ä½
+        //countè®°å½•è¡¥0çš„ä¸ªæ•°
         int count = 7 - moneyStr.length();
         for (int i = 0; i < count; i++) {
-            moneyStr = "Áã" + moneyStr;
+            moneyStr = "é›¶" + moneyStr;
         }
 
         System.out.println(moneyStr);
 
-        //4.²åÈëµ¥Î»
-        //¶¨ÒåÒ»¸öÊý×é±íÊ¾µ¥Î»
-        String[] arr = {"°Û","Ê°","Íò","Çª","°Û","Ê°","Ôª"};
+        //4.æ’å…¥å•ä½
+        //å®šä¹‰ä¸€ä¸ªæ•°ç»„è¡¨ç¤ºå•ä½
+        String[] arr = {"ä½°","æ‹¾","ä¸‡","ä»Ÿ","ä½°","æ‹¾","å…ƒ"};
         String result = "";
         for (int i = 0; i < moneyStr.length(); i++) {
             char c = moneyStr.charAt(i);
-            //°Ñ´óÐ´Êý×ÖºÍµ¥Î»Æ´½Óµ½resultÖÐ
+            //æŠŠå¤§å†™æ•°å­—å’Œå•ä½æ‹¼æŽ¥åˆ°resultä¸­
             result = result + c + arr[i];
         }
         System.out.println(result);
     }
 
     public static String getCapitalNumber(int num){
-        //¶¨ÒåÊý×é£¬ÈÃÊý×ÖºÍÖÐÎÄ´óÐ´²úÉú¶ÔÓ¦¹ØÏµ
-        String[] arr = {"Áã","Ò¼","·¡","Èþ","ËÁ","Îé","Â½","Æâ","°Æ","¾Á"};
-        //·µ»Ø½á¹û
+        //å®šä¹‰æ•°ç»„ï¼Œè®©æ•°å­—å’Œä¸­æ–‡å¤§å†™äº§ç”Ÿå¯¹åº”å…³ç³»
+        String[] arr = {"é›¶","å£¹","è´°","å","è‚†","ä¼","é™†","æŸ’","æŒ","çŽ–"};
+        //è¿”å›žç»“æžœ
         return arr[num];
     }
 }

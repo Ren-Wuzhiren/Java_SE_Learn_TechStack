@@ -3,31 +3,31 @@ import java.util.ArrayList;
 public class practise6 {
     public static void main(String[] args) {
         /*
-            ĞèÇó£º
-            1£¬main·½·¨ÖĞ¶¨ÒåÒ»¸ö¼¯ºÏ£¬´æÈëÈı¸öÓÃ»§¶ÔÏó¡£
-            ÓÃ»§ÊôĞÔÎª£ºid£¬username£¬password
-            2£¬ÒªÇó£º¶¨ÒåÒ»¸ö·½·¨£¬¸ù¾İid²éÕÒ¶ÔÓ¦µÄÑ§ÉúĞÅÏ¢¡£
-            Èç¹û´æÔÚ£¬·µ»ØË÷Òı
-            Èç¹û²»´æÔÚ£¬·µ»Ø-1
+            éœ€æ±‚ï¼š
+            1ï¼Œmainæ–¹æ³•ä¸­å®šä¹‰ä¸€ä¸ªé›†åˆï¼Œå­˜å…¥ä¸‰ä¸ªç”¨æˆ·å¯¹è±¡ã€‚
+            ç”¨æˆ·å±æ€§ä¸ºï¼šidï¼Œusernameï¼Œpassword
+            2ï¼Œè¦æ±‚ï¼šå®šä¹‰ä¸€ä¸ªæ–¹æ³•ï¼Œæ ¹æ®idæŸ¥æ‰¾å¯¹åº”çš„å­¦ç”Ÿä¿¡æ¯ã€‚
+            å¦‚æœå­˜åœ¨ï¼Œè¿”å›ç´¢å¼•
+            å¦‚æœä¸å­˜åœ¨ï¼Œè¿”å›-1
         */
 
-        //1.´´½¨¼¯ºÏ
+        //1.åˆ›å»ºé›†åˆ
         ArrayList<User> list = new ArrayList<>();
 
-        //2.´´½¨Èı¸öÓÃ»§¶ÔÏó
+        //2.åˆ›å»ºä¸‰ä¸ªç”¨æˆ·å¯¹è±¡
         User u1 = new User("dantalion", "arcaea001", "10plus");
         User u2 = new User("cyaegha", "arcaea002", "10plus");
         User u3 = new User("axiumcrisis", "arcaea003", "10plus");
 
-        //3.°ÑÓÃ»§¶ÔÏóÌí¼Óµ½¼¯ºÏµ±ÖĞ
+        //3.æŠŠç”¨æˆ·å¯¹è±¡æ·»åŠ åˆ°é›†åˆå½“ä¸­
         list.add(u1);
         list.add(u2);
         list.add(u3);
 
-        //4.µ÷ÓÃ·½·¨²é¿´idÊÇ·ñ´æÔÚ
+        //4.è°ƒç”¨æ–¹æ³•æŸ¥çœ‹idæ˜¯å¦å­˜åœ¨
         int index = getIndex(list, "arcaea002");
 
-        //5.´òÓ¡½á¹û
+        //5.æ‰“å°ç»“æœ
         System.out.println(index);
 
     }
@@ -36,12 +36,12 @@ public class practise6 {
     public static int getIndex(ArrayList<User> list, String id){
         for (int i = 0; i < list.size(); i++) {
             if(list.get(i).getId().equals(id)){
-                //Èç¹û´æÔÚ£¬·µ»ØË÷Òı
+                //å¦‚æœå­˜åœ¨ï¼Œè¿”å›ç´¢å¼•
                 return i;
             }
         }
 
-        //Èç¹û²»´æÔÚ£¬·µ»Ø-1
+        //å¦‚æœä¸å­˜åœ¨ï¼Œè¿”å›-1
         return -1;
     }
 }

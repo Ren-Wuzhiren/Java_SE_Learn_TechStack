@@ -2,15 +2,15 @@ package TreeSet;
 
 public class StudentPractise1 implements Comparable<StudentPractise1> {
     /*
-        ĞèÇó£º´´½¨ 5 ¸öÑ§Éú¶ÔÏó
-        ÊôĞÔ£º(ĞÕÃû£¬ÄêÁä£¬ÓïÎÄ³É¼¨£¬ÊıÑ§³É¼¨£¬Ó¢Óï³É¼¨),
-        °´ÕÕ×Ü·Ö´Ó¸ßµ½µÍÊä³öµ½¿ØÖÆÌ¨
-        Èç¹û×Ü·ÖÒ»Ñù£¬°´ÕÕÓïÎÄ³É¼¨ÅÅ
-        Èç¹ûÓïÎÄÒ»Ñù£¬°´ÕÕÊıÑ§³É¼¨ÅÅ
-        Èç¹ûÊıÑ§³É¼¨Ò»Ñù£¬°´ÕÕÓ¢Óï³É¼¨ÅÅ
-        Èç¹ûÓ¢ÎÄ³É¼¨Ò»Ñù£¬°´ÕÕÄêÁäÅÅ
-        Èç¹ûÄêÁäÒ»Ñù£¬°´ÕÕĞÕÃûµÄ×ÖÄ¸Ë³ĞòÅÅ
-        Èç¹û¶¼Ò»Ñù£¬ÈÏÎªÊÇÍ¬Ò»¸öÑ§Éú£¬²»´æ¡£
+        éœ€æ±‚ï¼šåˆ›å»º 5 ä¸ªå­¦ç”Ÿå¯¹è±¡
+        å±æ€§ï¼š(å§“åï¼Œå¹´é¾„ï¼Œè¯­æ–‡æˆç»©ï¼Œæ•°å­¦æˆç»©ï¼Œè‹±è¯­æˆç»©),
+        æŒ‰ç…§æ€»åˆ†ä»é«˜åˆ°ä½è¾“å‡ºåˆ°æ§åˆ¶å°
+        å¦‚æœæ€»åˆ†ä¸€æ ·ï¼ŒæŒ‰ç…§è¯­æ–‡æˆç»©æ’
+        å¦‚æœè¯­æ–‡ä¸€æ ·ï¼ŒæŒ‰ç…§æ•°å­¦æˆç»©æ’
+        å¦‚æœæ•°å­¦æˆç»©ä¸€æ ·ï¼ŒæŒ‰ç…§è‹±è¯­æˆç»©æ’
+        å¦‚æœè‹±æ–‡æˆç»©ä¸€æ ·ï¼ŒæŒ‰ç…§å¹´é¾„æ’
+        å¦‚æœå¹´é¾„ä¸€æ ·ï¼ŒæŒ‰ç…§å§“åçš„å­—æ¯é¡ºåºæ’
+        å¦‚æœéƒ½ä¸€æ ·ï¼Œè®¤ä¸ºæ˜¯åŒä¸€ä¸ªå­¦ç”Ÿï¼Œä¸å­˜ã€‚
     */
 
     private String name;
@@ -32,7 +32,7 @@ public class StudentPractise1 implements Comparable<StudentPractise1> {
     }
 
     /**
-     * »ñÈ¡
+     * è·å–
      * @return name
      */
     public String getName() {
@@ -40,7 +40,7 @@ public class StudentPractise1 implements Comparable<StudentPractise1> {
     }
 
     /**
-     * ÉèÖÃ
+     * è®¾ç½®
      * @param name
      */
     public void setName(String name) {
@@ -48,7 +48,7 @@ public class StudentPractise1 implements Comparable<StudentPractise1> {
     }
 
     /**
-     * »ñÈ¡
+     * è·å–
      * @return age
      */
     public int getAge() {
@@ -56,7 +56,7 @@ public class StudentPractise1 implements Comparable<StudentPractise1> {
     }
 
     /**
-     * ÉèÖÃ
+     * è®¾ç½®
      * @param age
      */
     public void setAge(int age) {
@@ -64,7 +64,7 @@ public class StudentPractise1 implements Comparable<StudentPractise1> {
     }
 
     /**
-     * »ñÈ¡
+     * è·å–
      * @return ChineseScore
      */
     public double getChineseScore() {
@@ -72,7 +72,7 @@ public class StudentPractise1 implements Comparable<StudentPractise1> {
     }
 
     /**
-     * ÉèÖÃ
+     * è®¾ç½®
      * @param ChineseScore
      */
     public void setChineseScore(double ChineseScore) {
@@ -80,7 +80,7 @@ public class StudentPractise1 implements Comparable<StudentPractise1> {
     }
 
     /**
-     * »ñÈ¡
+     * è·å–
      * @return MathScore
      */
     public double getMathScore() {
@@ -88,7 +88,7 @@ public class StudentPractise1 implements Comparable<StudentPractise1> {
     }
 
     /**
-     * ÉèÖÃ
+     * è®¾ç½®
      * @param MathScore
      */
     public void setMathScore(double MathScore) {
@@ -96,7 +96,7 @@ public class StudentPractise1 implements Comparable<StudentPractise1> {
     }
 
     /**
-     * »ñÈ¡
+     * è·å–
      * @return EngishScore
      */
     public double getEngishScore() {
@@ -104,7 +104,7 @@ public class StudentPractise1 implements Comparable<StudentPractise1> {
     }
 
     /**
-     * ÉèÖÃ
+     * è®¾ç½®
      * @param EngishScore
      */
     public void setEngishScore(double EngishScore) {

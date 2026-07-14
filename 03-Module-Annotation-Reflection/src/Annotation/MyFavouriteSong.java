@@ -10,9 +10,9 @@ import java.util.Arrays;
 
 public class MyFavouriteSong {
     public static void main(String[] args) {
-        //获取歌单
+        //鑾峰彇姝屽崟
         Class<MyFavouriteSong> mfs = MyFavouriteSong.class;
-        //获取指定注解
+        //鑾峰彇鎸囧畾娉ㄨВ
         //boolean result = mfs.isAnnotationPresent(Song.class);
         boolean result = MyFavouriteSong.class.isAnnotationPresent(Song.class);
         if (result) {

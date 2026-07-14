@@ -4,10 +4,10 @@ public class practise3 {
     public static void main(String[] args) {
 
 
-        //1.创建集合
+        //1.鍒涘缓闆嗗悎
         ArrayList<Integer> list = new ArrayList<>();
 
-        //2.添加元素
+        //2.娣诲姞鍏冪礌
         list.add(1);
         list.add(2);
         list.add(3);

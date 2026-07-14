@@ -6,22 +6,22 @@ import java.util.Set;
 
 public class MapDemo2 {
     public static void main(String[] args) {
-        //1.´´½¨¼¯ºÏ
+        //1.åˆ›å»ºé›†åˆ
         Map <String, String> map = new HashMap<>();
 
-        //2.Ìí¼Ó¶ÔÏó
+        //2.æ·»åŠ å¯¹è±¡
         map.put("Vulcanus", "Team Grimoire");
         map.put("Astral Quantization", "DJ Grimoire");
         map.put("Suito", "Aoi & NIWASHI");
 
-        //3.¼üÖµ¶Ô¶ÔÏó±éÀú
+        //3.é”®å€¼å¯¹å¯¹è±¡éå†
 
-        //3.1 Í¨¹ıÒ»¸ö·½·¨»ñÈ¡ËùÓĞµÄ¼üÖµ¶Ô¶ÔÏó£¬·µ»ØÒ»¸öSet¼¯ºÏ
+        //3.1 é€šè¿‡ä¸€ä¸ªæ–¹æ³•è·å–æ‰€æœ‰çš„é”®å€¼å¯¹å¯¹è±¡ï¼Œè¿”å›ä¸€ä¸ªSeté›†åˆ
         Set<Map.Entry<String, String>> entries = map.entrySet();
 
-        //3.2 ±éÀúentriesÕâ¸ö¼¯ºÏ£¬È¥µÃµ½ÀïÃæµÄÃ¿Ò»¸ö¼üÖµ¶Ô¶ÔÏó
+        //3.2 éå†entriesè¿™ä¸ªé›†åˆï¼Œå»å¾—åˆ°é‡Œé¢çš„æ¯ä¸€ä¸ªé”®å€¼å¯¹å¯¹è±¡
         for (Map.Entry<String, String> entry : entries) {
-            //3.3 ÀûÓÃentryµ÷ÓÃget·½·¨»ñÈ¡¼üºÍÖµ
+            //3.3 åˆ©ç”¨entryè°ƒç”¨getæ–¹æ³•è·å–é”®å’Œå€¼
             String key = entry.getKey();
             String value = entry.getValue();
             System.out.println(entry);

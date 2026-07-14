@@ -10,6 +10,6 @@ public class BasketballCoach extends Coach{
 
     @Override
     public void teach() {
-        System.out.println("ÀºÇò½ÌÁ·ÔÚ½Ì´òÀºÇò");
+        System.out.println("ç¯®çƒæ•™ç»ƒåœ¨æ•™æ‰“ç¯®çƒ");
     }
 }

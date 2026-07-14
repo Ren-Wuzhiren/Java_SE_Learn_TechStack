@@ -1,15 +1,15 @@
 public class Phone_1 {
-    //ÊôĞÔ
+    //å±æ€§
     private String brand;
     private String color;
     private double price;
 
-    //¿Õ²Î¹¹Ôì
+    //ç©ºå‚æ„é€ 
     public Phone_1(){
 
     }
 
-    //ÓĞ²Î¹¹Ôì
+    //æœ‰å‚æ„é€ 
     public Phone_1(String brand,
                    String color,
                    double price) {
@@ -18,7 +18,7 @@ public class Phone_1 {
         this.price = price;
     }
 
-    //·â×°:getXXX()ºÍsetXXX()·½·¨
+    //å°è£…:getXXX()å’ŒsetXXX()æ–¹æ³•
     public void setBrand() {
         this.brand = brand;
     }
@@ -43,18 +43,18 @@ public class Phone_1 {
         return price;
     }
 
-    //ĞĞÎª
+    //è¡Œä¸º
     public void call(){
         System.out.println(
-            "ÕıÔÚÊ¹ÓÃ¼Û¸ñÎª" + price +
-            "µÄ" + color +
-            "µÄ" + brand + "ÊÖ»ú´òµç»°");
+            "æ­£åœ¨ä½¿ç”¨ä»·æ ¼ä¸º" + price +
+            "çš„" + color +
+            "çš„" + brand + "æ‰‹æœºæ‰“ç”µè¯");
     }
 
     public void sendMessage(){
         System.out.println(
-            "ÕıÔÚÊ¹ÓÃ¼Û¸ñÎª" + price +
-            "µÄ" + color +
-            "µÄ" + brand + "ÊÖ»ú·¢¶ÌĞÅ");
+            "æ­£åœ¨ä½¿ç”¨ä»·æ ¼ä¸º" + price +
+            "çš„" + color +
+            "çš„" + brand + "æ‰‹æœºå‘çŸ­ä¿¡");
     }
 }

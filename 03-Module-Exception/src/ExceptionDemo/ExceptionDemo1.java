@@ -11,10 +11,10 @@ public class ExceptionDemo1 {
 
     private static void add(String s) throws Exception {
         if (s == null) {
-            throw new IOException("IO�쳣");
+            throw new IOException("IO异常");
         }
         if (!s.endsWith(".txt")) {
-            throw new FileNotFoundException("�ļ�δ�ҵ�");
-        } System.out.println("ִ��");
+            throw new FileNotFoundException("文件未找到");
+        } System.out.println("执行");
     }
 }

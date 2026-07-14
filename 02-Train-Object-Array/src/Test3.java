@@ -2,29 +2,29 @@ import java.util.Scanner;
 
 public class Test3 {
     public static void main(String[] args) {
-        //¼üÅÌÂ¼Èë£º
-        //nextInt();½ÓÊÕÕûÊı
-        //nextDouble();½ÓÊÕĞ¡Êı
-        //next();½ÓÊÕ×Ö·û´®
-        //Óöµ½¿Õ¸ñ£¬ÖÆ±í·û£¬»Ø³µ¾ÍÍ£Ö¹½ÓÊÕ¡£
+        //é”®ç›˜å½•å…¥ï¼š
+        //nextInt();æ¥æ”¶æ•´æ•°
+        //nextDouble();æ¥æ”¶å°æ•°
+        //next();æ¥æ”¶å­—ç¬¦ä¸²
+        //é‡åˆ°ç©ºæ ¼ï¼Œåˆ¶è¡¨ç¬¦ï¼Œå›è½¦å°±åœæ­¢æ¥æ”¶ã€‚
 
-        //µÚ¶şÌ×ÌåÏµ£º
-        //nextLine();½ÓÊÕ×Ö·û´®
-        //¿ÉÒÔ½ÓÊÕ¿Õ¸ñ£¬ÖÆ±í·û£¬Óöµ½»Ø³µ²ÅÍ£Ö¹½ÓÊÕÊı¾İ
+        //ç¬¬äºŒå¥—ä½“ç³»ï¼š
+        //nextLine();æ¥æ”¶å­—ç¬¦ä¸²
+        //å¯ä»¥æ¥æ”¶ç©ºæ ¼ï¼Œåˆ¶è¡¨ç¬¦ï¼Œé‡åˆ°å›è½¦æ‰åœæ­¢æ¥æ”¶æ•°æ®
 
         /*Scanner scanner = new Scanner(System.in);
-        System.out.println("ÇëÊäÈëÒ»¸öÕûÊı");
+        System.out.println("è¯·è¾“å…¥ä¸€ä¸ªæ•´æ•°");
         int num1 = scanner.nextInt();
         System.out.println(num1);
-        System.out.println("ÇëÊäÈëµÚ¶ş¸öÕûÊı");
+        System.out.println("è¯·è¾“å…¥ç¬¬äºŒä¸ªæ•´æ•°");
         int num2 = scanner.nextInt();
         System.out.println(num2);*/
 
         Scanner scanner = new Scanner(System.in);
-        System.out.println("ÇëÊäÈëÒ»¸ö×Ö·û´®");
+        System.out.println("è¯·è¾“å…¥ä¸€ä¸ªå­—ç¬¦ä¸²");
         String string1 = scanner.next();
         System.out.println(string1);
-        System.out.println("ÇëÊäÈëµÚ¶ş¸ö×Ö·û´®");
+        System.out.println("è¯·è¾“å…¥ç¬¬äºŒä¸ªå­—ç¬¦ä¸²");
         String string2 = scanner.next();
         System.out.println(string2);
     }

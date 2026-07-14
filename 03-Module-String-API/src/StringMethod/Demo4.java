@@ -2,11 +2,11 @@ package StringMethod;
 
 public class Demo4 {
     public static void main(String[] args) {
-        //1.char[] toCharArray() -> ½«×Ö·û´®×ª³ÉcharÊı×é
-        //2.byte[] getBytes() -> ½«×Ö·û´®×ª³ÉbyteÊı×é
-        //3.String replace(CharSequence c1,CharSequence c2)-> Ìæ»»×Ö·û
-        //CharSequence->StringµÄ½Ó¿Ú
-        //4.byte[] getBytes(String charsetName) -> °´ÕÕÖ¸¶¨µÄ±àÂë½«×Ö·û´®×ª³ÉbyteÊı×é
+        //1.char[] toCharArray() -> å°†å­—ç¬¦ä¸²è½¬æˆcharæ•°ç»„
+        //2.byte[] getBytes() -> å°†å­—ç¬¦ä¸²è½¬æˆbyteæ•°ç»„
+        //3.String replace(CharSequence c1,CharSequence c2)-> æ›¿æ¢å­—ç¬¦
+        //CharSequence->Stringçš„æ¥å£
+        //4.byte[] getBytes(String charsetName) -> æŒ‰ç…§æŒ‡å®šçš„ç¼–ç å°†å­—ç¬¦ä¸²è½¬æˆbyteæ•°ç»„
 
         String s1 = "gulp";
         char[] charArray = s1.toCharArray();

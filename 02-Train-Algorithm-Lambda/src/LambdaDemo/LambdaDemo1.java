@@ -1,10 +1,10 @@
 package LambdaDemo;
 
 public class LambdaDemo1{
-    //lambda±í´ïÊ½Ê¹ÓÃ·½·¨be like£º
+    //lambdaè¡¨è¾¾å¼ä½¿ç”¨æ–¹æ³•be likeï¼š
     public static void main(String[] args) {
         method(()-> {
-                System.out.println("ÕıÔÚÓÎÓ¾~~~");
+                System.out.println("æ­£åœ¨æ¸¸æ³³~~~");
             }
         );
     }

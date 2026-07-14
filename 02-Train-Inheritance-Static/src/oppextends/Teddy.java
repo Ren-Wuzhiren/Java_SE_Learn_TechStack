@@ -2,6 +2,6 @@ package oppextends;
 
 public class Teddy extends Dog{
     public void touch(){
-        System.out.println("Ì©µÏ²äÍÈ");
+        System.out.println("æ³°è¿ªè¹­è…¿");
     }
 }

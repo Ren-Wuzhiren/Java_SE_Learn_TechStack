@@ -7,11 +7,11 @@ public class Test {
 
         s.setName("ISFP");
         s.setAge(14);
-        s.setClassName("³õ¶ş¶ş°à");
+        s.setClassName("åˆäºŒäºŒç­");
 
         t.setName("ESTJ");
         t.setAge(35);
-        t.setDepartment("ÊıÑ§Ïµ");
+        t.setDepartment("æ•°å­¦ç³»");
 
         System.out.println(s.getName() + ", " + s.getAge() + ", " + s.getClassName());
         s.fillForm();

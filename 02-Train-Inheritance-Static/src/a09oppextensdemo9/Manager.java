@@ -5,7 +5,7 @@ public class Manager extends Employee{
 
     @Override
     public void work() {
-        System.out.println("¾­ÀíÕıÔÚ¹ÜÀíÆäËûÈË");
+        System.out.println("ç»ç†æ­£åœ¨ç®¡ç†å…¶ä»–äºº");
     }
 
     public Manager(double bonus) {

@@ -2,23 +2,23 @@ import java.util.ArrayList;
 
 public class practise4 {
     public static void main(String[] args) {
-        //´´½¨Ò»¸ö´æ´¢Ñ§Éú¶ÔÏóµÄ¼¯ºÏ£¬´æ´¢3¸öÑ§Éú¶ÔÏó
-        //Ê¹ÓÃ³ÌĞòÊµÏÖÔÚ¿ØÖÆÌ¨±éÀú¸Ã¼¯ºÏ
+        //åˆ›å»ºä¸€ä¸ªå­˜å‚¨å­¦ç”Ÿå¯¹è±¡çš„é›†åˆï¼Œå­˜å‚¨3ä¸ªå­¦ç”Ÿå¯¹è±¡
+        //ä½¿ç”¨ç¨‹åºå®ç°åœ¨æ§åˆ¶å°éå†è¯¥é›†åˆ
 
-        //1.´´½¨¼¯ºÏ
+        //1.åˆ›å»ºé›†åˆ
         ArrayList<Student> list = new ArrayList<>();
 
-        //2.´´½¨Ñ§Éú¶ÔÏó
+        //2.åˆ›å»ºå­¦ç”Ÿå¯¹è±¡
         Student s1 = new Student("Dantalion",2);
         Student s2 = new Student("Vulcanus",3);
         Student s3 = new Student("Rrhar'il",4);
 
-        //3.Ìí¼ÓÔªËØ
+        //3.æ·»åŠ å…ƒç´ 
         list.add(s1);
         list.add(s2);
         list.add(s3);
 
-        //4.±éÀú¼¯ºÏ
+        //4.éå†é›†åˆ
         for (int i = 0; i < list.size(); i++) {
             Student stu = list.get(i);
             System.out.println(stu.getName() + " " + stu.getAge());

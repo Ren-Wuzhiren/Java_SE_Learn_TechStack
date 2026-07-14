@@ -30,7 +30,7 @@ public abstract class Animal {
     }
 
     public void drinkWater(){
-        System.out.println("ºÈË®");
+        System.out.println("å–æ°´");
     }
 
     public abstract void eat();

@@ -5,13 +5,13 @@ public class StudentSystem {
     public static void main(String[] args) {
         ArrayList<Student2> list = new ArrayList<>();
         loop: while(true){
-            System.out.println("-------------»¶Ó­À´µ½ºÚÂíÑ§Éú¹ÜÀíÏµÍ³----------------");
-            System.out.println("1£ºÌí¼ÓÑ§Éú");
-            System.out.println("2£ºÉ¾³ıÑ§Éú");
-            System.out.println("3£ºĞŞ¸ÄÑ§Éú");
-            System.out.println("4£º²éÑ¯Ñ§Éú");
-            System.out.println("5£ºÍË³ö");
-            System.out.println("ÇëÊäÈëÄúµÄÑ¡Ôñ:");
+            System.out.println("-------------æ¬¢è¿æ¥åˆ°é»‘é©¬å­¦ç”Ÿç®¡ç†ç³»ç»Ÿ----------------");
+            System.out.println("1ï¼šæ·»åŠ å­¦ç”Ÿ");
+            System.out.println("2ï¼šåˆ é™¤å­¦ç”Ÿ");
+            System.out.println("3ï¼šä¿®æ”¹å­¦ç”Ÿ");
+            System.out.println("4ï¼šæŸ¥è¯¢å­¦ç”Ÿ");
+            System.out.println("5ï¼šé€€å‡º");
+            System.out.println("è¯·è¾“å…¥æ‚¨çš„é€‰æ‹©:");
 
             Scanner sc = new Scanner(System.in);
             String choose = sc.next();
@@ -21,117 +21,117 @@ public class StudentSystem {
                 case "3" -> updateStudent(list);
                 case "4" -> readStudent(list);
                 case "5" -> {
-                    System.out.println("ÍË³ö");
+                    System.out.println("é€€å‡º");
                     System.exit(0);
                 }
-                default -> System.out.println("Ã»ÓĞÕâ¸öÑ¡Ïî");
+                default -> System.out.println("æ²¡æœ‰è¿™ä¸ªé€‰é¡¹");
             }
         }
     }
 
-    //Ìí¼ÓÑ§Éú
+    //æ·»åŠ å­¦ç”Ÿ
     public static void createStudent(ArrayList<Student2> list){
-        //ÀûÓÃ¿Õ²Î¹¹Ôì´´½¨Ñ§Éú¶ÔÏó
+        //åˆ©ç”¨ç©ºå‚æ„é€ åˆ›å»ºå­¦ç”Ÿå¯¹è±¡
         Student2 s = new Student2();
 
         Scanner sc = new Scanner(System.in);
         String id = null;
         while (true) {
-            System.out.println("Ñ§Éúid:");
+            System.out.println("å­¦ç”Ÿid:");
             id = sc.next();
             boolean flag = contains(list, id);
             if(flag){
-                //±íÊ¾idÒÑ¾­´æÔÚ£¬ÖØĞÂÂ¼Èë
-                System.out.println("idÒÑ¾­´æÔÚ£¬ÇëÖØĞÂÂ¼Èë");
+                //è¡¨ç¤ºidå·²ç»å­˜åœ¨ï¼Œé‡æ–°å½•å…¥
+                System.out.println("idå·²ç»å­˜åœ¨ï¼Œè¯·é‡æ–°å½•å…¥");
             }else{
-                //±íÊ¾id²»´æÔÚ£¬¿ÉÒÔÊ¹ÓÃ
+                //è¡¨ç¤ºidä¸å­˜åœ¨ï¼Œå¯ä»¥ä½¿ç”¨
                 s.setId(id);
                 break;
             }
         }
 
-        System.out.println("Ñ§ÉúĞÕÃû:");
+        System.out.println("å­¦ç”Ÿå§“å:");
         String name = sc.next();
         s.setName(name);
 
-        System.out.println("Ñ§ÉúÄêÁä:");
+        System.out.println("å­¦ç”Ÿå¹´é¾„:");
         int age = sc.nextInt();
         s.setAge(age);
 
-        System.out.println("Ñ§Éú¼ÒÍ¥×¡Ö·:");
+        System.out.println("å­¦ç”Ÿå®¶åº­ä½å€:");
         String address = sc.next();
         s.setAddress(address);
 
-        //°ÑÑ§Éú¶ÔÏóÌí¼Óµ½¼¯ºÏµ±ÖĞ
+        //æŠŠå­¦ç”Ÿå¯¹è±¡æ·»åŠ åˆ°é›†åˆå½“ä¸­
         list.add(s);
 
-        //ÌáÊ¾Ò»ÏÂÓÃ»§
-        System.out.println("Ñ§ÉúĞÅÏ¢Ìí¼Ó³É¹¦");
+        //æç¤ºä¸€ä¸‹ç”¨æˆ·
+        System.out.println("å­¦ç”Ÿä¿¡æ¯æ·»åŠ æˆåŠŸ");
 
     }
 
-    //É¾³ıÑ§Éú
+    //åˆ é™¤å­¦ç”Ÿ
     public static void deleteStudent(ArrayList<Student2> list){
         Scanner sc = new Scanner(System.in);
-        System.out.println("ÇëÊäÈëÒªÉ¾³ıµÄid:");
+        System.out.println("è¯·è¾“å…¥è¦åˆ é™¤çš„id:");
         String id = sc.next();
-        //²éÑ¯IDÔÚ¼¯ºÏÖĞµÄË÷Òı
+        //æŸ¥è¯¢IDåœ¨é›†åˆä¸­çš„ç´¢å¼•
         int index = getindex(list, id);
-        //¶Ôindex½øĞĞÅĞ¶Ï
+        //å¯¹indexè¿›è¡Œåˆ¤æ–­
 
-        //Èç¹û-1, ¾Í±íÊ¾²»´æÔÚ, ½áÊø·½·¨»Øµ½³õÊ¼²Ëµ¥
+        //å¦‚æœ-1, å°±è¡¨ç¤ºä¸å­˜åœ¨, ç»“æŸæ–¹æ³•å›åˆ°åˆå§‹èœå•
         if (index >= 0) {
-            //Èç¹û>=0µÄ, ±íÊ¾´æÔÚÖ±½ÓÉ¾³ı
+            //å¦‚æœ>=0çš„, è¡¨ç¤ºå­˜åœ¨ç›´æ¥åˆ é™¤
             list.remove(index);
-            System.out.println("idÎª" + id + "µÄÑ§ÉúÉ¾³ı³É¹¦");
+            System.out.println("idä¸º" + id + "çš„å­¦ç”Ÿåˆ é™¤æˆåŠŸ");
         }else{
-            System.out.println("id²»´æÔÚ, É¾³ıÊ§°Ü");
+            System.out.println("idä¸å­˜åœ¨, åˆ é™¤å¤±è´¥");
         }
 
     }
 
-    //ĞŞ¸ÄÑ§Éú
+    //ä¿®æ”¹å­¦ç”Ÿ
     public static void updateStudent(ArrayList<Student2> list){
         Scanner sc = new Scanner(System.in);
-        System.out.println("ÇëÊäÈëÒªĞŞ¸ÄµÄÑ§Éúid");
+        System.out.println("è¯·è¾“å…¥è¦ä¿®æ”¹çš„å­¦ç”Ÿid");
         String id = sc.next();
 
         int index = getindex(list, id);
 
         if(index == -1){
-            System.out.println("ÒªĞŞ¸ÄµÄid²»´æÔÚ£¬ÇëÖØĞÂÊäÈë");
+            System.out.println("è¦ä¿®æ”¹çš„idä¸å­˜åœ¨ï¼Œè¯·é‡æ–°è¾“å…¥");
             return;
         }
 
-        //µ±´úÂëÖ´ĞĞµ½ÕâÀï±íÊ¾Ê²Ã´? ±íÊ¾µ±Ç°µÄIDÊÇ´æÔÚµÄ
-        //»ñÈ¡ÒªĞŞ¸ÄµÄÑ§Éú¶ÔÏó
+        //å½“ä»£ç æ‰§è¡Œåˆ°è¿™é‡Œè¡¨ç¤ºä»€ä¹ˆ? è¡¨ç¤ºå½“å‰çš„IDæ˜¯å­˜åœ¨çš„
+        //è·å–è¦ä¿®æ”¹çš„å­¦ç”Ÿå¯¹è±¡
         Student2 stu = list.get(index);
 
-        //ÊäÈëÆäËûµÄĞÅÏ¢²¢ĞŞ¸Ä
-        System.out.println("ÒªĞŞ¸ÄµÄÑ§ÉúĞÕÃû");
+        //è¾“å…¥å…¶ä»–çš„ä¿¡æ¯å¹¶ä¿®æ”¹
+        System.out.println("è¦ä¿®æ”¹çš„å­¦ç”Ÿå§“å");
         String newName = sc.next();
         stu.setName(newName);
 
-        System.out.println("ÒªĞŞ¸ÄµÄÑ§ÉúÄêÁä");
+        System.out.println("è¦ä¿®æ”¹çš„å­¦ç”Ÿå¹´é¾„");
         int newAge = sc.nextInt();
         stu.setAge(newAge);
 
-        System.out.println("ÒªĞŞ¸ÄµÄÑ§Éú¼ÒÍ¥×¡Ö·");
+        System.out.println("è¦ä¿®æ”¹çš„å­¦ç”Ÿå®¶åº­ä½å€");
         String newAddress = sc.next();
         stu.setAddress(newAddress);
 
-        System.out.println("Ñ§ÉúĞÅÏ¢ĞŞ¸Ä³É¹¦");
+        System.out.println("å­¦ç”Ÿä¿¡æ¯ä¿®æ”¹æˆåŠŸ");
     }
 
-    //²éÑ¯Ñ§Éú
+    //æŸ¥è¯¢å­¦ç”Ÿ
     public static void readStudent(ArrayList<Student2> list){
         if(list.size() == 0){
-            System.out.println("µ±Ç°ÎŞÑ§ÉúĞÅÏ¢, ÇëÌí¼ÓºóÔÙ²éÑ¯");
-            //½áÊø·½·¨
+            System.out.println("å½“å‰æ— å­¦ç”Ÿä¿¡æ¯, è¯·æ·»åŠ åå†æŸ¥è¯¢");
+            //ç»“æŸæ–¹æ³•
             return;
         }
 
-        System.out.println("id\t\tĞÕÃû\tÄêÁä\t¼ÒÍ¥×¡Ö·");
+        System.out.println("id\t\tå§“å\tå¹´é¾„\tå®¶åº­ä½å€");
         for (int i = 0; i < list.size(); i++) {
             Student2 stu = list.get(i);
             System.out.println(stu.getId() + "\t" + stu.getName() + "\t" + stu.getAge() + "\t" + stu.getAddress());
@@ -139,38 +139,38 @@ public class StudentSystem {
         }
     }
 
-    //ÅĞ¶ÏidÔÚ¼¯ºÏÖĞÊÇ·ñ´æÔÚ
+    //åˆ¤æ–­idåœ¨é›†åˆä¸­æ˜¯å¦å­˜åœ¨
     public static boolean contains(ArrayList<Student2> list, String id){
-        //Ñ­»·±éÀú¼¯ºÏµÃµ½ÀïÃæµÄÃ¿Ò»¸öÑ§Éú¶ÔÏó
+        //å¾ªç¯éå†é›†åˆå¾—åˆ°é‡Œé¢çš„æ¯ä¸€ä¸ªå­¦ç”Ÿå¯¹è±¡
         /*for (int i = 0; i < list.size(); i++) {
             Student2 stu = list.get(i);
             String sid = stu.getId();
             if(sid.equals(id)){
-                //´æÔÚ£ºtrue
+                //å­˜åœ¨ï¼štrue
                 return true;
             }
         }
 
-        //²»´æÔÚ£ºfalse
+        //ä¸å­˜åœ¨ï¼šfalse
         return false;*/
         return getindex(list,id) >= 0;
     }
 
     public static int getindex(ArrayList<Student2> list, String id){
-        //±éÀú¼¯ºÏ
+        //éå†é›†åˆ
         for (int i = 0; i < list.size(); i++) {
-            //µÃµ½Ã¿Ò»¸öÑ§Éú¶ÔÏó
+            //å¾—åˆ°æ¯ä¸€ä¸ªå­¦ç”Ÿå¯¹è±¡
             Student2 stu = list.get(i);
-            //µÃµ½Ã¿Ò»¸öÑ§Éú¶ÔÏóµÄid
+            //å¾—åˆ°æ¯ä¸€ä¸ªå­¦ç”Ÿå¯¹è±¡çš„id
             String sid = stu.getId();
-            //ÄÃ×Å¼¯ºÏÖĞµÄÑ§ÉúID¸úÒªÉ¾³ıµÄID½øĞĞ±È½Ï
+            //æ‹¿ç€é›†åˆä¸­çš„å­¦ç”ŸIDè·Ÿè¦åˆ é™¤çš„IDè¿›è¡Œæ¯”è¾ƒ
             if(sid.equals(id)){
-                //Èç¹ûÒ»ÑùÄÇ¾Í·µ»ØË÷Òı
+                //å¦‚æœä¸€æ ·é‚£å°±è¿”å›ç´¢å¼•
                 return i;
             }
         }
 
-        //µ±Ñ­»·½áÊøÖ®ºó£¬»¹Ã»ÓĞÕÒµ½£¬¾Í±íÊ¾²»´æÔÚ·µ»Ø-1
+        //å½“å¾ªç¯ç»“æŸä¹‹åï¼Œè¿˜æ²¡æœ‰æ‰¾åˆ°ï¼Œå°±è¡¨ç¤ºä¸å­˜åœ¨è¿”å›-1
         return -1;
     }
 }

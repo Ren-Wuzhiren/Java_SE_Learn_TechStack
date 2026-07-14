@@ -39,13 +39,13 @@ public class Employee {
         this.salary = salary;
     }
 
-    //¹¤×÷
+    //å·¥ä½œ
     public void work(){
-        System.out.println("Ô±¹¤ÔÚ¹¤×÷");
+        System.out.println("å‘˜å·¥åœ¨å·¥ä½œ");
     }
 
-    //³Ô·¹
+    //åƒé¥­
     public void eat(){
-        System.out.println("³ÔÃ×·¹");
+        System.out.println("åƒç±³é¥­");
     }
 }

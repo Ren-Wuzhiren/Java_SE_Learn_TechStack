@@ -4,18 +4,18 @@ import java.util.TreeSet;
 
 public class TreeSetDemo2 {
     public static void main(String[] args) {
-        //比较器comparable的用法：
+        //姣旇緝鍣╟omparable鐨勭敤娉曪細
 
-        //创建集合
+        //鍒涘缓闆嗗悎
         TreeSet<Student> ts = new TreeSet<>();
 
-        //打印学生对象
+        //鎵撳嵃瀛︾敓瀵硅薄
         Student s1 = new Student("ESTP", 20);
         Student s2 = new Student("ENTP", 18);
         Student s3 = new Student("INTP", 19);
         Student s4 = new Student("ISTP", 21);
 
-        //添加元素
+        //娣诲姞鍏冪礌
         ts.add(s4);
         ts.add(s1);
         ts.add(s3);

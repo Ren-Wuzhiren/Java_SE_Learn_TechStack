@@ -9,16 +9,16 @@ import java.util.function.Consumer;
 public class MapDemo1 {
     public static void main(String[] args) {
         /*
-            Ìí¼ÓÔªËØ        V put(K key,V value)
-            ¸ù¾İ¼üÉ¾³ı¼üÖµ¶ÔÔªËØ      V remove(Object key)
-            ÒÆ³ıËùÓĞµÄ¼üÖµ¶ÔÔªËØ      void clear
-            ÅĞ¶Ï¼¯ºÏÊÇ·ñ°üº¬Ö¸¶¨µÄ¼ü        boolean containsKey(Object key)
-            ÅĞ¶Ï¼¯ºÏÊÇ·ñ°üº¬Ö¸¶¨µÄÖµ        boolean containsValue(Object value)
-            ÅĞ¶Ï¼¯ºÏÊÇ·ñÎª¿Õ        boolean isEmpty()
-            ¼¯ºÏµÄ³¤¶È,Ò²¾ÍÊÇ¼¯ºÏÖĞ¼üÖµ¶ÔµÄ¸öÊı      int size
+            æ·»åŠ å…ƒç´         V put(K key,V value)
+            æ ¹æ®é”®åˆ é™¤é”®å€¼å¯¹å…ƒç´       V remove(Object key)
+            ç§»é™¤æ‰€æœ‰çš„é”®å€¼å¯¹å…ƒç´       void clear
+            åˆ¤æ–­é›†åˆæ˜¯å¦åŒ…å«æŒ‡å®šçš„é”®        boolean containsKey(Object key)
+            åˆ¤æ–­é›†åˆæ˜¯å¦åŒ…å«æŒ‡å®šçš„å€¼        boolean containsValue(Object value)
+            åˆ¤æ–­é›†åˆæ˜¯å¦ä¸ºç©º        boolean isEmpty()
+            é›†åˆçš„é•¿åº¦,ä¹Ÿå°±æ˜¯é›†åˆä¸­é”®å€¼å¯¹çš„ä¸ªæ•°      int size
         */
 
-        //map¼¯ºÏµÄµÚÒ»ÖÖ±éÀú·½Ê½£º
+        //mapé›†åˆçš„ç¬¬ä¸€ç§éå†æ–¹å¼ï¼š
 
         Map<String, String> map = new HashMap<>();
 
@@ -44,7 +44,7 @@ public class MapDemo1 {
 
         //System.out.println(map);
 
-        //1.iterator±éÀú
+        //1.iteratoréå†
         Set<String> key = map.keySet();
 
         Iterator<String> it = key.iterator();
@@ -54,7 +54,7 @@ public class MapDemo1 {
 
         System.out.println("==================");
 
-        //2.ÔöÇ¿forÑ­»·
+        //2.å¢å¼ºforå¾ªç¯
         for (String k : key) {
             System.out.println(k);
             String value = map.get(k);
@@ -63,7 +63,7 @@ public class MapDemo1 {
 
         System.out.println("==================");
 
-        //3.lambda±í´ïÊ½
+        //3.lambdaè¡¨è¾¾å¼
         key.forEach(s1 -> {System.out.println(s1);});
         key.forEach(s2 -> {
                 String value = map.get(s2);

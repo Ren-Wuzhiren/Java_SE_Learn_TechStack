@@ -2,34 +2,34 @@ import java.util.Scanner;
 
 public class CarTest {
     public static void main(String[] args) {
-        //´´½¨Ò»¸öÊı×éÓÃÀ´´æÈı¸öÆû³µ¶ÔÏó
+        //åˆ›å»ºä¸€ä¸ªæ•°ç»„ç”¨æ¥å­˜ä¸‰ä¸ªæ±½è½¦å¯¹è±¡
         Car[] arr = new Car[3];
 
-        //´´½¨Æû³µ¶ÔÏó£¬Êı¾İÀ´×Ô¼üÅÌÂ¼Èë
+        //åˆ›å»ºæ±½è½¦å¯¹è±¡ï¼Œæ•°æ®æ¥è‡ªé”®ç›˜å½•å…¥
         Scanner scanner = new Scanner(System.in);
         for (int i = 0; i < arr.length; i++) {
-            //´´½¨Æû³µ¶ÔÏó
+            //åˆ›å»ºæ±½è½¦å¯¹è±¡
             Car car = new Car();
-            //Â¼ÈëÆ·ÅÆ
-            System.out.println("ÇëÊäÈëÆû³µÆ·ÅÆ");
+            //å½•å…¥å“ç‰Œ
+            System.out.println("è¯·è¾“å…¥æ±½è½¦å“ç‰Œ");
             String brand = scanner.next();
             car.setBrand(brand);
 
-            //Â¼Èë¼Û¸ñ
-            System.out.println("ÇëÊäÈëÆû³µÆ·¼Û¸ñ");
+            //å½•å…¥ä»·æ ¼
+            System.out.println("è¯·è¾“å…¥æ±½è½¦å“ä»·æ ¼");
             int price = scanner.nextInt();
             car.setPrice(price);
 
-            //Â¼ÈëÑÕÉ«
-            System.out.println("ÇëÊäÈëÆû³µÑÕÉ«");
+            //å½•å…¥é¢œè‰²
+            System.out.println("è¯·è¾“å…¥æ±½è½¦é¢œè‰²");
             String color = scanner.next();
             car.setColor(color);
 
-            //°ÑÆû³µÈÃ¶ÔÏóÌí¼Óµ½Êı×éÖĞ
+            //æŠŠæ±½è½¦è®©å¯¹è±¡æ·»åŠ åˆ°æ•°ç»„ä¸­
             arr[i] = car;
         }
 
-        //±éÀúÊı×é
+        //éå†æ•°ç»„
         for (int i = 0; i < arr.length; i++) {
             Car car = arr[i];
             System.out.println(car.getBrand() + " "

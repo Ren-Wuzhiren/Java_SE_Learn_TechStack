@@ -3,6 +3,6 @@ package demo5;
 public abstract class InterImpl implements Inter{
     @Override
     public void method() {
-        System.out.println("ÊµÏÖÀàÖØĞ´³éÏó·½·¨");
+        System.out.println("å®ç°ç±»é‡å†™æŠ½è±¡æ–¹æ³•");
     }
 }

@@ -30,14 +30,14 @@ public class Phone {
     }
 
     public void call(){
-        System.out.println("´òµç»°");
+        System.out.println("æ‰“ç”µè¯");
     }
 
     public void sendMessage(){
-        System.out.println("·¢¶ÌĞÅ");
+        System.out.println("å‘çŸ­ä¿¡");
     }
 
     public void playGame(){
-        System.out.println("ÍæÓÎÏ·");
+        System.out.println("ç©æ¸¸æˆ");
     }
 }

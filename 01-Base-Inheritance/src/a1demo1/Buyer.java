@@ -10,6 +10,6 @@ public class Buyer extends Employee{
 
     @Override
     public void work() {
-        System.out.println("²É¹º×¨Ô±ÕýÔÚ²É¹ºÒ»Ð©¶«Î÷");
+        System.out.println("é‡‡è´­ä¸“å‘˜æ­£åœ¨é‡‡è´­ä¸€äº›ä¸œè¥¿");
     }
 }

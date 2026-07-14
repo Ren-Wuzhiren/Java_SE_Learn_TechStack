@@ -1,18 +1,18 @@
 public class practise10 {
     public static void main(String[] args) {
-        //1.»ñÈ¡Ò»¸öÊÖ»úºÅÂë
+        //1.è·å–ä¸€ä¸ªæ‰‹æœºå·ç 
         String phoneNumber = "13112349468";
 
-        //2.½ØÈ¡ÊÖ»úºÅÂëÇ°ÃæÈıÎ»
+        //2.æˆªå–æ‰‹æœºå·ç å‰é¢ä¸‰ä½
         String start = phoneNumber.substring(0, 3);
 
-        //3.½ØÈ¡ÊÖ»úºÅÂëºóËÄÎ»
+        //3.æˆªå–æ‰‹æœºå·ç åå››ä½
         String end = phoneNumber.substring(7);
 
-        //4.Æ´½Ó
+        //4.æ‹¼æ¥
         String result = start + "****" + end;
 
-        //5.´òÓ¡
+        //5.æ‰“å°
         System.out.println(result);
     }
 }

@@ -2,9 +2,9 @@ import java.util.Scanner;
 
 public class practise5 {
     public static void main(String[] args) {
-        //¼üÅÌÂ¼ÈëÒ»¸ö×Ö·û´®£¬Ê¹ÓÃ³ÌĞòÊµÏÖÔÚ¿ØÖÆÌ¨±éÀú¸Ã×Ö·û´®
+        //é”®ç›˜å½•å…¥ä¸€ä¸ªå­—ç¬¦ä¸²ï¼Œä½¿ç”¨ç¨‹åºå®ç°åœ¨æ§åˆ¶å°éå†è¯¥å­—ç¬¦ä¸²
         Scanner sc = new Scanner(System.in);
-        System.out.println("ÇëÊäÈëÒ»¸ö×Ö·û´®");
+        System.out.println("è¯·è¾“å…¥ä¸€ä¸ªå­—ç¬¦ä¸²");
         String str = sc.next();
         for (int i = 0; i < str.length(); i++) {
             char c = str.charAt(i);

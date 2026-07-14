@@ -1,16 +1,16 @@
 public class practise11 {
     public static void main(String[] args) {
-        //1.¶¨ÒåÒ»¸ö×Ö·û´®¼ÇÂ¼Éí·İÖ¤ºÅÂë
+        //1.å®šä¹‰ä¸€ä¸ªå­—ç¬¦ä¸²è®°å½•èº«ä»½è¯å·ç 
         String id = "32128120200101234";
 
-        //2.»ñÈ¡³öÉúÄêÔÂÈÕ
+        //2.è·å–å‡ºç”Ÿå¹´æœˆæ—¥
         String year = id.substring(6, 10);
         String month = id.substring(10, 12);
         String day = id.substring(12, 14);
-        System.out.println("ÈËÎïĞÅÏ¢Îª£º");
-        System.out.println("³öÉúÄêÔÂÈÕ£º" + year + "Äê" + month + "ÔÂ" + day + "ÈÕ");
+        System.out.println("äººç‰©ä¿¡æ¯ä¸ºï¼š");
+        System.out.println("å‡ºç”Ÿå¹´æœˆæ—¥ï¼š" + year + "å¹´" + month + "æœˆ" + day + "æ—¥");
 
-        //3.»ñÈ¡ĞÔ±ğ
+        //3.è·å–æ€§åˆ«
         char gender = id.charAt(16);
 
         //'0' <=> 48
@@ -26,9 +26,9 @@ public class practise11 {
 
         int num = gender - 48;
         if(num % 2 == 0){
-            System.out.println("ĞÔ±ğÎª£ºÅ®");
+            System.out.println("æ€§åˆ«ä¸ºï¼šå¥³");
         }else{
-            System.out.println("ĞÔ±ğÎª£ºÄĞ");
+            System.out.println("æ€§åˆ«ä¸ºï¼šç”·");
         }
 
     }

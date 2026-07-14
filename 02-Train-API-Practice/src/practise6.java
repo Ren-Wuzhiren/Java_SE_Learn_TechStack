@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class practise6 {
     public static void main(String[] args) {
-        //¼üÅÌÂ¼ÈëÒ»¸ö×Ö·û´®£¬Í³¼Æ¸Ã×Ö·û´®ÖĞ´óĞ´×ÖÄ¸×Ö·û£¬Ğ¡Ğ´×ÖÄ¸×Ö·û£¬Êı×Ö×Ö·û³öÏÖµÄ´ÎÊı(²»¿¼ÂÇÆäËû×Ö·û)
+        //é”®ç›˜å½•å…¥ä¸€ä¸ªå­—ç¬¦ä¸²ï¼Œç»Ÿè®¡è¯¥å­—ç¬¦ä¸²ä¸­å¤§å†™å­—æ¯å­—ç¬¦ï¼Œå°å†™å­—æ¯å­—ç¬¦ï¼Œæ•°å­—å­—ç¬¦å‡ºç°çš„æ¬¡æ•°(ä¸è€ƒè™‘å…¶ä»–å­—ç¬¦)
         Scanner sc = new Scanner(System.in);
         String str = sc.next();
         int bigCount = 0;
@@ -18,8 +18,8 @@ public class practise6 {
                 numCount++;
             }
         }
-        System.out.println("Ğ¡Ğ´×ÖÄ¸Ò»¹²ÓĞ£º" + smallCount + "¸ö");
-        System.out.println("´óĞ´×ÖÄ¸Ò»¹²ÓĞ£º" + bigCount + "¸ö");
-        System.out.println("Êı×ÖÒ»¹²ÓĞ£º" + numCount + "¸ö");
+        System.out.println("å°å†™å­—æ¯ä¸€å…±æœ‰ï¼š" + smallCount + "ä¸ª");
+        System.out.println("å¤§å†™å­—æ¯ä¸€å…±æœ‰ï¼š" + bigCount + "ä¸ª");
+        System.out.println("æ•°å­—ä¸€å…±æœ‰ï¼š" + numCount + "ä¸ª");
     }
 }

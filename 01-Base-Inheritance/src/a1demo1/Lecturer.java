@@ -10,6 +10,6 @@ public class Lecturer extends Employee{
 
     @Override
     public void work() {
-        System.out.println("½²Ê¦ÕýÔÚ½²¿Î");
+        System.out.println("è®²å¸ˆæ­£åœ¨è®²è¯¾");
     }
 }

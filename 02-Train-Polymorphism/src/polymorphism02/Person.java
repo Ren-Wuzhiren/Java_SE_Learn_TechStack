@@ -3,16 +3,16 @@ package polymorphism02;
 public class Person {
 
     /*
-        3.¶¨ÒåPersonÀà/ËÇÑøÔ±
-        ÊôĞÔ£º
-        ĞÕÃû£¬ÄêÁä
-        ĞĞÎª£º
-        keepPet(Dog dog,String something)·½·¨
-        ¹¦ÄÜ£ºÎ¹Ñø³èÎï¹·£¬something±íÊ¾Î¹ÑøµÄ¶«Î÷
-        ĞĞÎª£º
-        keepPet(Cat cat,String something)·½·¨
-        ¹¦ÄÜ£ºÎ¹Ñø³èÎïÃ¨£¬something±íÊ¾Î¹ÑøµÄ¶«Î÷
-        Éú³É¿Õ²ÎÓĞ²Î¹¹Ôì£¬setºÍget·½·¨
+        3.å®šä¹‰Personç±»/é¥²å…»å‘˜
+        å±æ€§ï¼š
+        å§“åï¼Œå¹´é¾„
+        è¡Œä¸ºï¼š
+        keepPet(Dog dog,String something)æ–¹æ³•
+        åŠŸèƒ½ï¼šå–‚å…»å® ç‰©ç‹—ï¼Œsomethingè¡¨ç¤ºå–‚å…»çš„ä¸œè¥¿
+        è¡Œä¸ºï¼š
+        keepPet(Cat cat,String something)æ–¹æ³•
+        åŠŸèƒ½ï¼šå–‚å…»å® ç‰©çŒ«ï¼Œsomethingè¡¨ç¤ºå–‚å…»çš„ä¸œè¥¿
+        ç”Ÿæˆç©ºå‚æœ‰å‚æ„é€ ï¼Œsetå’Œgetæ–¹æ³•
     */
 
     private String name;
@@ -42,23 +42,23 @@ public class Person {
         this.age = age;
     }
 
-    //ËÇÑøĞŞ¹·¹´
+    //é¥²å…»ä¿®ç‹—å‹¾
     public void keepPet(Dog dog,String something){
-        System.out.println("ÄêÁäÎª" + getAge() + "µÄ" + getName() + "ÑøÁËÒ»Ö»"
-                + dog.getColor() + "ÑÕÉ«µÄ" + dog.getAge() +"ËêµÄ¹·");
+        System.out.println("å¹´é¾„ä¸º" + getAge() + "çš„" + getName() + "å…»äº†ä¸€åª"
+                + dog.getColor() + "é¢œè‰²çš„" + dog.getAge() +"å²çš„ç‹—");
         dog.eat(something);
     }
 
-    //ËÇÑøÃ¨ßä
+    //é¥²å…»çŒ«å’ª
     public void keepPet(Cat cat,String something){
-        System.out.println("ÄêÁäÎª" + getAge() + "µÄ" + getName() + "ÑøÁËÒ»Ö»"
-                + cat.getColor() + "ÑÕÉ«µÄ" + cat.getAge() +"ËêµÄ¹·");
+        System.out.println("å¹´é¾„ä¸º" + getAge() + "çš„" + getName() + "å…»äº†ä¸€åª"
+                + cat.getColor() + "é¢œè‰²çš„" + cat.getAge() +"å²çš„ç‹—");
         cat.eat(something);
     }
 
     public void keepPet(Animal animal,String something){
-        System.out.println("ÄêÁäÎª" + getAge() + "µÄ" + getName() + "ÑøÁËÒ»Ö»"
-                + animal.getColor() + "ÑÕÉ«µÄ" + animal.getAge() +"ËêµÄ¶¯Îï");
+        System.out.println("å¹´é¾„ä¸º" + getAge() + "çš„" + getName() + "å…»äº†ä¸€åª"
+                + animal.getColor() + "é¢œè‰²çš„" + animal.getAge() +"å²çš„åŠ¨ç‰©");
         animal.eat(something);
     }
 }

@@ -6,16 +6,16 @@ import java.util.Set;
 
 public class HashTableDemo1 {
     public static void main(String[] args) {
-        //1.创建集合
+        //1.鍒涘缓闆嗗悎
         Hashtable <String, String> ht = new Hashtable<>();
 
-        //2.添加对象
+        //2.娣诲姞瀵硅薄
         ht.put("reinforce", "improve");
         ht.put("delightful", "pleasure");
         ht.put("delightful", "joyful");
         ht.put("responsibility", "obligation");
 
-        //3.循环遍历
+        //3.寰幆閬嶅巻
         ht.forEach((s1, s2) -> {
                 Set<String> key = ht.keySet();
                 Collection<String> values = ht.values();

@@ -1,6 +1,6 @@
 public class StudentTest4 {
     public static void main(String[] args) {
-        //ÒªÇó5£º²éÑ¯Êı×éidÎª¡°2¡±µÄÑ§Éú£¬Èç¹û´æÔÚ£¬Ôò½«ËûµÄÄêÁä+1Ëê
+        //è¦æ±‚5ï¼šæŸ¥è¯¢æ•°ç»„idä¸ºâ€œ2â€çš„å­¦ç”Ÿï¼Œå¦‚æœå­˜åœ¨ï¼Œåˆ™å°†ä»–çš„å¹´é¾„+1å²
         Student[] arr = new Student[4];
 
         Student stu1 = new Student(1,"enfp",16);
@@ -20,15 +20,15 @@ public class StudentTest4 {
             student.setAge(newAge);
             printArr(arr);
         }else{
-            System.out.println("É¾³ıÊ§°Ü£¬µ±Ç°id²»´æÔÚ");
+            System.out.println("åˆ é™¤å¤±è´¥ï¼Œå½“å‰idä¸å­˜åœ¨");
         }
     }
 
     public static int getIndex(Student[] arr, int id){
         for (int i = 0; i < arr.length; i++) {
-            //ÒÀ´ÎµÃµ½Ã¿¸öÑ§Éú¶ÔÏó
+            //ä¾æ¬¡å¾—åˆ°æ¯ä¸ªå­¦ç”Ÿå¯¹è±¡
             Student stu = arr[i];
-            //¶Ôstu½øĞĞ·Ç¿ÕÅĞ¶Ï
+            //å¯¹stuè¿›è¡Œéç©ºåˆ¤æ–­
             if(stu != null){
                 int sid = stu.getId();
                 if(sid == id){
@@ -37,7 +37,7 @@ public class StudentTest4 {
             }
         }
 
-        //µ±Ñ­»·½áÊøºó£¬Ã»ÕÒµ½¾Í±íÊ¾²»´æÔÚ
+        //å½“å¾ªç¯ç»“æŸåï¼Œæ²¡æ‰¾åˆ°å°±è¡¨ç¤ºä¸å­˜åœ¨
         return -1;
     }
 

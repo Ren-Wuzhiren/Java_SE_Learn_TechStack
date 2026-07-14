@@ -10,10 +10,10 @@ public class Cat extends Animal{
 
     @Override
     public void eat(String sth) {
-        System.out.println(getAge() + "µÄ" + getColor() + "ÑÕÉ«µÄÃ¨ÃĞ×ÅÑÛ¾¦²à×ÅÍ·³Ô" + sth);
+        System.out.println(getAge() + "çš„" + getColor() + "é¢œè‰²çš„çŒ«çœ¯ç€çœ¼ç›ä¾§ç€å¤´åƒ" + sth);
     }
 
     public void catchMouse(){
-        System.out.println("Ã¨ÔÚ×¥Êó");
+        System.out.println("çŒ«åœ¨æŠ“é¼ ");
     }
 }

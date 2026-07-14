@@ -5,16 +5,16 @@ import java.util.Map;
 
 public class MapDemo3 {
     public static void main(String[] args) {
-        //´´½¨¼¯ºÏ
+        //åˆ›å»ºé›†åˆ
         Map<String, String> map = new HashMap<>();
 
-        //Ìí¼Ó¶ÔÏó
+        //æ·»åŠ å¯¹è±¡
         map.put("1","a");
         map.put("2","b");
         map.put("3","c");
         map.put("4","d");
 
-        //±éÀú£¨lambda£©
+        //éå†ï¼ˆlambdaï¼‰
         map.forEach((key, value) -> {System.out.println(key + " = " + value);});
     }
 }

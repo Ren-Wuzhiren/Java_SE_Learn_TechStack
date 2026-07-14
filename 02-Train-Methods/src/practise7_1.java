@@ -3,93 +3,93 @@ import java.util.Scanner;
 public class practise7_1 {
     public static void main(String[] args) {
         /*
-            ÐèÇó:
-            »úÆ±¼Û¸ñ°´ÕÕµ­¼¾Íú¼¾¡¢Í·µÈ²ÕºÍ¾­¼Ã²ÕÊÕ·Ñ¡¢ÊäÈë»úÆ±Ô­¼Û¡¢ÔÂ·ÝºÍÍ·µÈ²Õ»ò¾­¼Ã²Õ¡£
-            °´ÕÕÈçÏÂ¹æÔò¼ÆËã»úÆ±¼Û¸ñ£ºÍú¼¾£¨5-10ÔÂ£©Í·µÈ²Õ9ÕÛ£¬¾­¼Ã²Õ8.5ÕÛ£¬µ­¼¾£¨11ÔÂµ½À´Äê4ÔÂ£©Í·µÈ²Õ7ÕÛ£¬¾­¼Ã²Õ6.5ÕÛ
+            éœ€æ±‚:
+            æœºç¥¨ä»·æ ¼æŒ‰ç…§æ·¡å­£æ—ºå­£ã€å¤´ç­‰èˆ±å’Œç»æµŽèˆ±æ”¶è´¹ã€è¾“å…¥æœºç¥¨åŽŸä»·ã€æœˆä»½å’Œå¤´ç­‰èˆ±æˆ–ç»æµŽèˆ±ã€‚
+            æŒ‰ç…§å¦‚ä¸‹è§„åˆ™è®¡ç®—æœºç¥¨ä»·æ ¼ï¼šæ—ºå­£ï¼ˆ5-10æœˆï¼‰å¤´ç­‰èˆ±9æŠ˜ï¼Œç»æµŽèˆ±8.5æŠ˜ï¼Œæ·¡å­£ï¼ˆ11æœˆåˆ°æ¥å¹´4æœˆï¼‰å¤´ç­‰èˆ±7æŠ˜ï¼Œç»æµŽèˆ±6.5æŠ˜
         */
 
 
-        //Â¼Èë»úÆ±Ô­¼Û£¬ÔÂ·Ý£¬Í·µÈ²Õ/¾­¼Ã²Õ
+        //å½•å…¥æœºç¥¨åŽŸä»·ï¼Œæœˆä»½ï¼Œå¤´ç­‰èˆ±/ç»æµŽèˆ±
         /*
-            Ô­¼Û£ºprice
-            ÔÂ·Ý£ºmonth
-            ÖÖÀà£ºvarieties£¨0£ºÍ·µÈ²Õ£¬1£º¾­¼Ã²Õ£©
+            åŽŸä»·ï¼šprice
+            æœˆä»½ï¼šmonth
+            ç§ç±»ï¼švarietiesï¼ˆ0ï¼šå¤´ç­‰èˆ±ï¼Œ1ï¼šç»æµŽèˆ±ï¼‰
         */
 
         Scanner scanner = new Scanner(System.in);
-        System.out.println("ÇëÊäÈë»úÆ±Ô­¼Û");
+        System.out.println("è¯·è¾“å…¥æœºç¥¨åŽŸä»·");
         int price = scanner.nextInt();
-        System.out.println("ÇëÊäÈëµ±Ç°ÔÂ·Ý");
+        System.out.println("è¯·è¾“å…¥å½“å‰æœˆä»½");
         int month = scanner.nextInt();
-        System.out.println("ÇëÊäÈëµ±Ç°¹ºÂòµÄ²ÕÎ»");
+        System.out.println("è¯·è¾“å…¥å½“å‰è´­ä¹°çš„èˆ±ä½");
         int varieties = scanner.nextInt();
 
-        //ÅÐ¶ÏÔÂ·ÝÊÇÍú¼¾»¹ÊÇµ­¼¾
+        //åˆ¤æ–­æœˆä»½æ˜¯æ—ºå­£è¿˜æ˜¯æ·¡å­£
         /*
-            Íú¼¾£ºmonth >= 5 && month <= 10
-            µ­¼¾£º(month >= 11 && month <= 12) || (month >= 1 && month <= 4)
+            æ—ºå­£ï¼šmonth >= 5 && month <= 10
+            æ·¡å­£ï¼š(month >= 11 && month <= 12) || (month >= 1 && month <= 4)
         */
 
-        //Ctrl+Alt+M:×Ô¶¯³éÈ¡
+        //Ctrl+Alt+M:è‡ªåŠ¨æŠ½å–
         if(month >= 5 && month <= 10){
-            //Íú¼¾
+            //æ—ºå­£
             //getPrice(price, varieties,0.9, 0.85);
-            System.out.println("ÇëÂ¼Èë»úÆ±ÖÖÀà");
+            System.out.println("è¯·å½•å…¥æœºç¥¨ç§ç±»");
             price = getPrice(varieties, price, 0.9, 0.85);
         }else if((month >= 11 && month <= 12) || (month >= 1 && month <= 4)){
-            //µ­¼¾
+            //æ·¡å­£
             //getPrice(price, varieties,0.7, 0.65);
-            System.out.println("ÇëÂ¼Èë»úÆ±ÖÖÀà");
+            System.out.println("è¯·å½•å…¥æœºç¥¨ç§ç±»");
             price = getPrice(varieties, price, 0.7, 0.65);
         }else{
-            //·Ç·¨Êý¾Ý
-            System.out.println("¼üÅÌÂ¼ÈëÔÂ·Ý²»ºÏ·¨");
+            //éžæ³•æ•°æ®
+            System.out.println("é”®ç›˜å½•å…¥æœˆä»½ä¸åˆæ³•");
         }
 
         System.out.println(price);
 
-        //ÅÐ¶Ï»úÆ±ÖÖÀà£¨1:¾­¼Ã²Õ/0:Í·µÈ²Õ£©
+        //åˆ¤æ–­æœºç¥¨ç§ç±»ï¼ˆ1:ç»æµŽèˆ±/0:å¤´ç­‰èˆ±ï¼‰
         /*
-            System.out.println("ÇëÂ¼Èë»úÆ±ÖÖÀà");
+            System.out.println("è¯·å½•å…¥æœºç¥¨ç§ç±»");
             if(varieties == 0){
-                //Í·µÈ²Õ
+                //å¤´ç­‰èˆ±
                 price = (int)(price * 0.9);
             }else if(varieties == 1){
-                //¾­¼Ã²Õ
+                //ç»æµŽèˆ±
                 price = (int)(price * 0.85);
             }else{
-                System.out.println("Ã»ÓÐÕâ¸ö²ÖÎ»");
+                System.out.println("æ²¡æœ‰è¿™ä¸ªä»“ä½");
             }
         */
 
-        //¸ù¾ÝÊµ¼ÊÇé¿ö¼ÆËã¶ÔÓ¦¼Û¸ñ
+        //æ ¹æ®å®žé™…æƒ…å†µè®¡ç®—å¯¹åº”ä»·æ ¼
 
     }
     public static int getPrice(int varieties, int price, double x, double x1) {
         if (varieties == 0) {
-            //Í·µÈ²Õ
+            //å¤´ç­‰èˆ±
             price = (int) (price * x);
         } else if (varieties == 1) {
-            //¾­¼Ã²Õ
+            //ç»æµŽèˆ±
             price = (int) (price * x1);
         } else {
-            System.out.println("Ã»ÓÐÕâ¸ö²ÖÎ»");
+            System.out.println("æ²¡æœ‰è¿™ä¸ªä»“ä½");
         }
         return price;
     }
-    //1.¸ù¾Ý²ÕÎ»ºÍÕÛ¿Û¼ÆËã×îÖÕÆ±¼Û
-    //2.ÎÒÐèÒªÔ­¼Û ²ÕÎ» Í·µÈ²ÕÕÛ¿Û ¾­¼Ã²ÕÕÛ¿Û
-    //3.·½·¨µ÷ÓÃ´¦ÐèÒªÕâ¸ö½á¹û
+    //1.æ ¹æ®èˆ±ä½å’ŒæŠ˜æ‰£è®¡ç®—æœ€ç»ˆç¥¨ä»·
+    //2.æˆ‘éœ€è¦åŽŸä»· èˆ±ä½ å¤´ç­‰èˆ±æŠ˜æ‰£ ç»æµŽèˆ±æŠ˜æ‰£
+    //3.æ–¹æ³•è°ƒç”¨å¤„éœ€è¦è¿™ä¸ªç»“æžœ
     /*
         public static int getPrice(int price, int varieties, double v0, double v1){
             if(varieties == 0){
-                //Í·µÈ²Õ
+                //å¤´ç­‰èˆ±
                 price = (int)(price * v0);
             }else if(varieties == 1){
-                //¾­¼Ã²Õ
+                //ç»æµŽèˆ±
                 price = (int)(price * v1);
             }else{
-                System.out.println("Ã»ÓÐÕâ¸ö²ÖÎ»");
+                System.out.println("æ²¡æœ‰è¿™ä¸ªä»“ä½");
             }
             return price;
     */

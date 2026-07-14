@@ -1,7 +1,7 @@
 public class Phone {
-    private String brand; //品牌
-    private int price; //价格
-    private String color; //颜色
+    private String brand; //鍝佺墝
+    private int price; //浠锋牸
+    private String color; //棰滆壊
 
     public Phone() {
 

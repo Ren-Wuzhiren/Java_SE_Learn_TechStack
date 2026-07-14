@@ -3,23 +3,23 @@ import java.util.Scanner;
 public class practise7_5 {
     public static void main(String[] args) {
         /*
-            �ڳ�������У���6����ί��ѡ�ִ�֣�������Χ��[0 - 100]֮���������
-            ѡ�ֵ����÷�Ϊ��ȥ����߷֡���ͷֺ��4����ί��ƽ���֣�������������̲������ѡ�ֵĵ÷֡�
+            在唱歌比赛中，有6名评委给选手打分，分数范围是[0 - 100]之间的整数。
+            选手的最后得分为：去掉最高分、最低分后的4个评委的平均分，请完成上述过程并计算出选手的得分。
         */
 
-        //����һ�����飬�洢6λ��ί�Ĵ�֣�0~100��
+        //定义一个数组，存储6位评委的打分（0~100）
         int[] scoreArr = getScores();
         for (int i = 0; i < scoreArr.length; i++) {
             System.out.println(scoreArr[i]);
         }
 
-        //�����������ֵ����Сֵ
+        //求出数组的最大值和最小值
         int max = getMax(scoreArr);
         int min = getMin(scoreArr);
-        //���������6���������ܺͣ����ܺ� - ��� - ��С��/4
+        //求出数组中6个分数的总和，（总和 - 最大 - 最小）/4
         int sum = getSum(scoreArr);
         int avg = (sum - max - min)/(scoreArr.length - 2);
-        //��ӡ���
+        //打印结果
         System.out.println(avg);
     }
 
@@ -31,7 +31,7 @@ public class practise7_5 {
         return sum;
     }
 
-    //���������ֵ
+    //求数组最大值
     public static int getMax(int[] scoreArr){
         int max = scoreArr[0];
         for (int i = 1; i < scoreArr.length; i++) {
@@ -56,13 +56,13 @@ public class practise7_5 {
         int[] scores = new int[6];
         Scanner scanner = new Scanner(System.in);
         for (int i = 0; i < scores.length; ) {
-            System.out.println("�������" + (i + 1) + "λ��ί�ķ���");
+            System.out.println("请输入第" + (i + 1) + "位评委的分数");
             int score = scanner.nextInt();
             if(score >= 0 && score <= 100){
                 scores[i] = score;
                 i++;
             }else{
-                System.out.println("¼��������Ϸ�������������");
+                System.out.println("录入分数不合法，请重新输入");
             }
         }
         return scores;

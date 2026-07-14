@@ -5,7 +5,7 @@ public class Test{
         new Swim(){
             @Override
             public void swim() {
-                System.out.println("重写游泳方法, 1");
+                System.out.println("閲嶅啓娓告吵鏂规硶, 1");
             }
         }.swim();
 
@@ -13,7 +13,7 @@ public class Test{
         Swim s = new Swim() {
             @Override
             public void swim() {
-                System.out.println("重写游泳方法, 2");
+                System.out.println("閲嶅啓娓告吵鏂规硶, 2");
             }
         };
 

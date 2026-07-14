@@ -30,7 +30,7 @@ public class Employee {
     }
 
     public void work(){
-        System.out.println("员工正在工作");
+        System.out.println("鍛樺伐姝ｅ湪宸ヤ綔");
     }
 
 

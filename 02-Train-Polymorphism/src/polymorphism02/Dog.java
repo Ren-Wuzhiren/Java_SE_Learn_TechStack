@@ -2,15 +2,15 @@ package polymorphism02;
 
 public class Dog extends Animal{
     /*
-        ÊôĞÔ£º
-        ÄêÁä£¬ÑÕÉ«
-        ĞĞÎª:
-        eat(String something)(something±íÊ¾³ÔµÄ¶«Î÷)
-        ¿´¼ÒlookHome·½·¨(ÎŞ²ÎÊı)
+        å±æ€§ï¼š
+        å¹´é¾„ï¼Œé¢œè‰²
+        è¡Œä¸º:
+        eat(String something)(somethingè¡¨ç¤ºåƒçš„ä¸œè¥¿)
+        çœ‹å®¶lookHomeæ–¹æ³•(æ— å‚æ•°)
     */
 
-    //¿Õ²Î¹¹Ôì
-    //´øÈ«²¿²ÎÊıµÄ¹¹Ôì
+    //ç©ºå‚æ„é€ 
+    //å¸¦å…¨éƒ¨å‚æ•°çš„æ„é€ 
 
 
     public Dog() {
@@ -23,10 +23,10 @@ public class Dog extends Animal{
 
     @Override
     public void eat(String sth) {
-        System.out.println(getAge() + "µÄ" + getColor() + "ÑÕÉ«µÄ¹·Á½Ö»Ç°ÍÈËÀËÀµÄ±§×¡" + sth + "ÃÍ³Ô");
+        System.out.println(getAge() + "çš„" + getColor() + "é¢œè‰²çš„ç‹—ä¸¤åªå‰è…¿æ­»æ­»çš„æŠ±ä½" + sth + "çŒ›åƒ");
     }
 
     public void lookHome(){
-        System.out.println("¹·ÔÚ¿´¼Ò");
+        System.out.println("ç‹—åœ¨çœ‹å®¶");
     }
 }

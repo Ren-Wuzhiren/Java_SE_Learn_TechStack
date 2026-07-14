@@ -1,20 +1,20 @@
 public class GoodsTest {
     public static void main(String[] args) {
 
-        //´´½¨Ò»¸öÊı×é
+        //åˆ›å»ºä¸€ä¸ªæ•°ç»„
         Goods[] arr = new Goods[3];
 
-        //´´½¨3¸öÉÌÆ·¶ÔÏó
-        Goods g1 = new Goods("001", "»ªÎªP40", 5999.0, 100);
-        Goods g2 = new Goods("002", "±£ÎÂ±­", 277.0, 50);
-        Goods g3 = new Goods("003", "èÛè½", 12.0, 70);
+        //åˆ›å»º3ä¸ªå•†å“å¯¹è±¡
+        Goods g1 = new Goods("001", "åä¸ºP40", 5999.0, 100);
+        Goods g2 = new Goods("002", "ä¿æ¸©æ¯", 277.0, 50);
+        Goods g3 = new Goods("003", "æ¸æ", 12.0, 70);
 
-        //°ÑÉÌÆ·Ìí¼Óµ½Êı×éÖĞ
+        //æŠŠå•†å“æ·»åŠ åˆ°æ•°ç»„ä¸­
         arr[0] = g1;
         arr[1] = g2;
         arr[2] = g3;
 
-        //±éÀú
+        //éå†
         for (int i = 0; i < arr.length; i++) {
             Goods goods = arr[i];
             System.out.println(goods.getId() + ", "

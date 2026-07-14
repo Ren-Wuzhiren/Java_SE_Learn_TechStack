@@ -11,6 +11,6 @@ public class Rabbit extends Animal{
 
     @Override
     public void eat() {
-        System.out.println("ÍÃ×ÓÔÚ³ÔºúÂÜ²·");
+        System.out.println("å…”å­åœ¨åƒèƒ¡èåœ");
     }
 }

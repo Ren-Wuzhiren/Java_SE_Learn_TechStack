@@ -1,13 +1,13 @@
 public class practise1 {
     public static void main(String[] args) {
-        //1.Ê¹ÓÃÖ±½Ó¸³Öµ
+        //1.ä½¿ç”¨ç›´æ¥èµ‹å€¼
 
-        //2.new·½Ê½
-        //¿Õ²Î¹¹Ôì
+        //2.newæ–¹å¼
+        //ç©ºå‚æ„é€ 
         String s2 = new String();
         System.out.println("@" + s2 + "!");
 
-        //´«µİÒ»¸ö×Ö·ûÊı×é£¬¸ù¾İ×Ö·ûÊı×éµÄÄÚÈİÔÙ´´½¨Ò»¸öĞÂµÄ×Ö·û´®¶ÔÏó
+        //ä¼ é€’ä¸€ä¸ªå­—ç¬¦æ•°ç»„ï¼Œæ ¹æ®å­—ç¬¦æ•°ç»„çš„å†…å®¹å†åˆ›å»ºä¸€ä¸ªæ–°çš„å­—ç¬¦ä¸²å¯¹è±¡
         char[] chars = {'a','b','c','d'};
         String s3 = new String(chars);
         System.out.println(s3);

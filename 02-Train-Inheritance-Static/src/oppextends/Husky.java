@@ -2,6 +2,6 @@ package oppextends;
 
 public class Husky extends Dog{
     public void breakHome(){
-        System.out.println("¹þÊ¿ÆæÔÚ²ð¼Ò");
+        System.out.println("å“ˆå£«å¥‡åœ¨æ‹†å®¶");
     }
 }

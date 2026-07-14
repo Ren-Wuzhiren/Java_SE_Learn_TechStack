@@ -2,6 +2,6 @@ package demo6;
 
 public class InterImpl implements Inter{
     public void method(){
-        System.out.println("InterImplÖØĞ´µÄ³éÏó·½·¨");
+        System.out.println("InterImplé‡å†™çš„æŠ½è±¡æ–¹æ³•");
     }
 }

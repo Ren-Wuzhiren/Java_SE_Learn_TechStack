@@ -5,19 +5,19 @@ import java.util.TreeSet;
 
 public class TreeSetDemo1 {
     public static void main(String[] args) {
-        //1.´´½¨¼¯ºÏ¶ÔÏó
+        //1.åˆ›å»ºé›†åˆå¯¹è±¡
         TreeSet<Integer> ts = new TreeSet<>();
 
-        //2.Ìí¼ÓÔªËØ
+        //2.æ·»åŠ å…ƒç´ 
         ts.add(1);
         ts.add(2);
         ts.add(3);
         ts.add(4);
         ts.add(5);
 
-        //3.±éÀúÔªËØ
+        //3.éå†å…ƒç´ 
 
-        //µü´úÆ÷
+        //è¿­ä»£å™¨
         Iterator<Integer> it = ts.iterator();
         while(it.hasNext()){
             int s = it.next();
@@ -26,14 +26,14 @@ public class TreeSetDemo1 {
 
         System.out.println("-------------------");
 
-        //ÔöÇ¿forÑ­»·
+        //å¢å¼ºforå¾ªç¯
         for (Integer t : ts) {
             System.out.println(t);
         }
 
         System.out.println("-------------------");
 
-        //¦Ë±í´ïÊ½
+        //Î»è¡¨è¾¾å¼
         ts.forEach(integer -> System.out.println(integer));
     }
 }

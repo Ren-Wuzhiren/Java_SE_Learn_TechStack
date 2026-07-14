@@ -2,9 +2,9 @@ package oppextends;
 
 public class Test {
     public static void main(String[] args) {
-        //´´½¨¶ÔÏó²¢µ÷ÓÃ¶ÔÏó
+        //åˆ›å»ºå¯¹è±¡å¹¶è°ƒç”¨å¯¹è±¡
 
-        //1.´´½¨²¼Å¼Ã¨¶ÔÏó
+        //1.åˆ›å»ºå¸ƒå¶çŒ«å¯¹è±¡
         Ragdoll rd = new Ragdoll();
         rd.eat();
         rd.drink();
@@ -12,7 +12,7 @@ public class Test {
 
         System.out.println("-------------------");
 
-        //2.´´½¨¹şÊ¿ÆæµÄ¶ÔÏó
+        //2.åˆ›å»ºå“ˆå£«å¥‡çš„å¯¹è±¡
         Husky h = new Husky();
         h.eat();
         h.drink();

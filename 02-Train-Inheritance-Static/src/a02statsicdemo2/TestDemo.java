@@ -2,7 +2,7 @@ package a02statsicdemo2;
 
 public class TestDemo {
     public static void main(String[] args) {
-        //²âÊÔ¹¤¾ßÀàÖĞµÄÁ½¸ö·½·¨ÊÇ·ñÕıÈ·
+        //æµ‹è¯•å·¥å…·ç±»ä¸­çš„ä¸¤ä¸ªæ–¹æ³•æ˜¯å¦æ­£ç¡®
 
         int[] arr1 = {1, 2, 3, 4, 5};
         String str = ArrayUtil.printArr(arr1);

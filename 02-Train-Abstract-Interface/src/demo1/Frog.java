@@ -3,7 +3,7 @@ package demo1;
 public class Frog extends Animal implements Swim{
     @Override
     public void eat() {
-        System.out.println("ÇàÍÜÔÚ³Ô³æ×Ó");
+        System.out.println("é’è›™åœ¨åƒè™«å­");
     }
 
     public Frog() {
@@ -15,6 +15,6 @@ public class Frog extends Animal implements Swim{
 
     @Override
     public void swim() {
-        System.out.println("ÍÜÓ¾");
+        System.out.println("è›™æ³³");
     }
 }

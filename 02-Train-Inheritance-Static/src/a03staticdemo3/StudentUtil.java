@@ -5,12 +5,12 @@ import java.util.ArrayList;
 public class StudentUtil {
     private StudentUtil(){}
 
-    //¾²Ì¬·½·¨
+    //é™æ€æ–¹æ³•
     public static int getMaxAgeStudent(ArrayList<Student> list){
-        //1.¶¨ÒåÒ»¸ö²ÎÕÕÎï
+        //1.å®šä¹‰ä¸€ä¸ªå‚ç…§ç‰©
         int max = list.get(0).getAge();
 
-        //2.Ñ­»·±éÀú¼¯ºÏ
+        //2.å¾ªç¯éå†é›†åˆ
         for (int i = 1; i < list.size(); i++) {
             int tempAge = list.get(i).getAge();
             if (tempAge > max) {
@@ -18,7 +18,7 @@ public class StudentUtil {
             }
         }
 
-        //3.Ö±½Ó·µ»Ømax
+        //3.ç›´æ¥è¿”å›max
         return max;
     }
 }

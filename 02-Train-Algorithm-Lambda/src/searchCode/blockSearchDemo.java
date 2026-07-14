@@ -3,54 +3,54 @@ package searchCode;
 public class blockSearchDemo {
     public static void main(String[] args) {
         /*
-            ·Ö¿é²éÕÒ
-            ºËĞÄË¼Ïë£º
-                ¿éÄÚÎŞĞò£¬¿é¼äÓĞĞò
-            ÊµÏÖ²½Öè£º
-                1.´´½¨Êı×éblockArr´æ·ÅÃ¿Ò»¸ö¿é¶ÔÏóµÄĞÅÏ¢
-                2.ÏÈ²éÕÒblockArrÈ·¶¨Òª²éÕÒµÄÊı¾İÊôÓÚÄÄÒ»¿é
-                3.ÔÙµ¥¶À±éÀúÕâÒ»¿éÊı¾İ¼´¿É
+            åˆ†å—æŸ¥æ‰¾
+            æ ¸å¿ƒæ€æƒ³ï¼š
+                å—å†…æ— åºï¼Œå—é—´æœ‰åº
+            å®ç°æ­¥éª¤ï¼š
+                1.åˆ›å»ºæ•°ç»„blockArrå­˜æ”¾æ¯ä¸€ä¸ªå—å¯¹è±¡çš„ä¿¡æ¯
+                2.å…ˆæŸ¥æ‰¾blockArrç¡®å®šè¦æŸ¥æ‰¾çš„æ•°æ®å±äºå“ªä¸€å—
+                3.å†å•ç‹¬éå†è¿™ä¸€å—æ•°æ®å³å¯
         */
 
         int[] arr = {16, 5, 9, 12, 21, 18,
                      32, 23, 37, 26, 45, 34,
                      50, 48, 61, 52, 73, 66};
 
-        //´´½¨Èı¸ö¿éµÄ¶ÔÏó
+        //åˆ›å»ºä¸‰ä¸ªå—çš„å¯¹è±¡
         Block b1 = new Block(21,0,5);
         Block b2 = new Block(45,6,11);
         Block b3 = new Block(73,12,17);
 
-        //¶¨ÒåÊı×éÓÃÀ´¹ÜÀíÈı¸ö¿éµÄ¶ÔÏó£¨Ë÷Òı±í£©
+        //å®šä¹‰æ•°ç»„ç”¨æ¥ç®¡ç†ä¸‰ä¸ªå—çš„å¯¹è±¡ï¼ˆç´¢å¼•è¡¨ï¼‰
         Block[] blockArr = {b1, b2, b3};
 
-        //¶¨ÒåÒ»¸ö±äÁ¿ÓÃÀ´¼ÇÂ¼Òª²éÕÒµÄÔªËØ
+        //å®šä¹‰ä¸€ä¸ªå˜é‡ç”¨æ¥è®°å½•è¦æŸ¥æ‰¾çš„å…ƒç´ 
         int num = 52;
 
-        //µ÷ÓÃ·½·¨£º´«µİË÷Òı±í£¬Êı×é£¬Òª²éÕÒµÄÔªËØ
+        //è°ƒç”¨æ–¹æ³•ï¼šä¼ é€’ç´¢å¼•è¡¨ï¼Œæ•°ç»„ï¼Œè¦æŸ¥æ‰¾çš„å…ƒç´ 
         int index = getIndex(blockArr, arr, num);
 
-        //´òÓ¡Ò»ÏÂ
+        //æ‰“å°ä¸€ä¸‹
         System.out.println(index);
 
     }
 
-    //ÀûÓÃ·Ö¿éµÄÔ­Àí£¬²éÑ¯numµÄË÷Òı
+    //åˆ©ç”¨åˆ†å—çš„åŸç†ï¼ŒæŸ¥è¯¢numçš„ç´¢å¼•
     private static int getIndex(Block[] blockArr, int[] arr, int num) {
 
-        //1.È·¶¨numberÊÇÔÚÄÄÒ»¿éµ±ÖĞ
+        //1.ç¡®å®šnumberæ˜¯åœ¨å“ªä¸€å—å½“ä¸­
         int indexBlock = findIndexBlock(blockArr, num);
 
         if (indexBlock == -1){
-            //±íÊ¾number²»ÔÚÊı×éµ±ÖĞ
+            //è¡¨ç¤ºnumberä¸åœ¨æ•°ç»„å½“ä¸­
             return -1;
         }
 
-        //2.»ñÈ¡ÕâÒ»¿éµÄÆğÊ¼Ë÷ÒıºÍ½áÊøË÷Òı
+        //2.è·å–è¿™ä¸€å—çš„èµ·å§‹ç´¢å¼•å’Œç»“æŸç´¢å¼•
         int startIndex = blockArr[indexBlock].getStartIndex();
         int endIndex = blockArr[indexBlock].getEndIndex();
 
-        //3.±éÀú
+        //3.éå†
         for (int i = startIndex; i < endIndex; i++) {
             if (arr[i] == num){
                 return i;
@@ -60,13 +60,13 @@ public class blockSearchDemo {
         return -1;
     }
 
-    //¶¨ÒåÒ»¸ö·½·¨£¬ÓÃÀ´È·¶¨numberÔÚÄÄÒ»¿éµ±ÖĞ
+    //å®šä¹‰ä¸€ä¸ªæ–¹æ³•ï¼Œç”¨æ¥ç¡®å®šnumberåœ¨å“ªä¸€å—å½“ä¸­
     public static int findIndexBlock(Block[] blockArr, int num){
         //Block b1 = new Block(21,0,5); -----0
         //Block b2 = new Block(45,6,11); -----1
         //Block b3 = new Block(73,12,17); -----2
 
-        //´Ó0Ë÷Òı¿ªÊ¼±éÀúblockArr£¬Èç¹ûnumĞ¡ÓÚµÈÓÚmax£¬ÄÇÃ´¾Í±íÊ¾numÊÇÔÚÕâÒ»¿éµ±ÖĞµÄ
+        //ä»0ç´¢å¼•å¼€å§‹éå†blockArrï¼Œå¦‚æœnumå°äºç­‰äºmaxï¼Œé‚£ä¹ˆå°±è¡¨ç¤ºnumæ˜¯åœ¨è¿™ä¸€å—å½“ä¸­çš„
         for (int i = 0; i < blockArr.length; i++) {
             if(num <= blockArr[i].getMax()){
                 return i;
@@ -78,9 +78,9 @@ public class blockSearchDemo {
 }
 
 class Block{
-    private int max; // ×î´óÖµ
-    private int startIndex; // ÆğÊ¼Ë÷Òı
-    private int endIndex; // ½áÊøË÷Òı
+    private int max; // æœ€å¤§å€¼
+    private int startIndex; // èµ·å§‹ç´¢å¼•
+    private int endIndex; // ç»“æŸç´¢å¼•
 
 
     public Block() {
@@ -93,7 +93,7 @@ class Block{
     }
 
     /**
-     * »ñÈ¡
+     * è·å–
      * @return max
      */
     public int getMax() {
@@ -101,7 +101,7 @@ class Block{
     }
 
     /**
-     * ÉèÖÃ
+     * è®¾ç½®
      * @param max
      */
     public void setMax(int max) {
@@ -109,7 +109,7 @@ class Block{
     }
 
     /**
-     * »ñÈ¡
+     * è·å–
      * @return startIndex
      */
     public int getStartIndex() {
@@ -117,7 +117,7 @@ class Block{
     }
 
     /**
-     * ÉèÖÃ
+     * è®¾ç½®
      * @param startIndex
      */
     public void setStartIndex(int startIndex) {
@@ -125,7 +125,7 @@ class Block{
     }
 
     /**
-     * »ñÈ¡
+     * è·å–
      * @return endIndex
      */
     public int getEndIndex() {
@@ -133,7 +133,7 @@ class Block{
     }
 
     /**
-     * ÉèÖÃ
+     * è®¾ç½®
      * @param endIndex
      */
     public void setEndIndex(int endIndex) {

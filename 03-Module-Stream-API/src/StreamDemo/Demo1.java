@@ -8,25 +8,25 @@ import java.util.stream.Stream;
 public class Demo1 {
     public static void main(String[] args) {
         ArrayList<String> list = new ArrayList<>();
-        list.add("ÕÅÎŞ¼É");
-        list.add("ÕÅÈı·á");
-        list.add("ÕÅ´ó±ë");
-        list.add("ÂÀ²»Î¤");
-        list.add("ÕÅÈı");
-        list.add("ÕÔ¼§");
-        list.add("ÕÅ´äÉ½");
-        list.add("‹ªš±");
+        list.add("å¼ æ— å¿Œ");
+        list.add("å¼ ä¸‰ä¸°");
+        list.add("å¼ å¤§å½ª");
+        list.add("å•ä¸éŸ¦");
+        list.add("å¼ ä¸‰");
+        list.add("èµµå§¬");
+        list.add("å¼ ç¿ å±±");
+        list.add("å«ªæ¯");
 
-        //½«list×ª»»³ÉstreamÁ÷
+        //å°†listè½¬æ¢æˆstreamæµ
         Stream<String> stream = list.stream();
-        //ĞèÇó1:É¸Ñ¡³öĞÕÕÅµÄÈË
-        //ĞèÇó2:É¸Ñ¡³öÈı¸ö×ÖµÄÕÅĞÕÈËÎï
-        //ĞèÇó3.±éÀú¼¯ºÏ,½«Èı¸ö×ÖĞÕÕÅµÄ´òÓ¡³öÀ´
+        //éœ€æ±‚1:ç­›é€‰å‡ºå§“å¼ çš„äºº
+        //éœ€æ±‚2:ç­›é€‰å‡ºä¸‰ä¸ªå­—çš„å¼ å§“äººç‰©
+        //éœ€æ±‚3.éå†é›†åˆ,å°†ä¸‰ä¸ªå­—å§“å¼ çš„æ‰“å°å‡ºæ¥
         /*
             stream.filter(new Predicate<String>() {
                 @Override
                 public boolean test(String s) {
-                    return s.startsWith("ÕÅ");
+                    return s.startsWith("å¼ ");
                 }
             }).filter(new Predicate<String>() {
                 @Override
@@ -41,8 +41,8 @@ public class Demo1 {
             });
         */
 
-        //¸ÄĞ´³Élambda±í´ïÊ½
-        stream.filter(s -> s.startsWith("ÕÅ"))
+        //æ”¹å†™æˆlambdaè¡¨è¾¾å¼
+        stream.filter(s -> s.startsWith("å¼ "))
                 .filter(s -> s.length() == 3)
                 .forEach(s -> System.out.println(s));
     }

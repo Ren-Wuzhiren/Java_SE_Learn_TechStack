@@ -1,10 +1,10 @@
 package a04staticdemo4;
 
 /*
-    ×Ü½á£º
-        ¾²Ì¬·½·¨ÖĞÃ»ÓĞthis¹Ø¼ü×Ö
-        ¾²Ì¬·½·¨ÖĞ£¬Ö»ÄÜ·ÃÎÊ¾²Ì¬
-        ·Ç¾²Ì¬·½·¨¿ÉÒÔ·ÃÎÊËùÓĞ
+    æ€»ç»“ï¼š
+        é™æ€æ–¹æ³•ä¸­æ²¡æœ‰thiså…³é”®å­—
+        é™æ€æ–¹æ³•ä¸­ï¼Œåªèƒ½è®¿é—®é™æ€
+        éé™æ€æ–¹æ³•å¯ä»¥è®¿é—®æ‰€æœ‰
 */
 
 public class Student {
@@ -12,15 +12,15 @@ public class Student {
     int age;
     static String teacherName;
 
-    //this: ±íÊ¾µ±Ç°·½·¨µ÷ÓÃÕßµÄµØÖ·Öµ
-    //Õâ¸öthis: ÊÇÓÉĞéÄâ»ú¸³ÖµµÄ
+    //this: è¡¨ç¤ºå½“å‰æ–¹æ³•è°ƒç”¨è€…çš„åœ°å€å€¼
+    //è¿™ä¸ªthis: æ˜¯ç”±è™šæ‹Ÿæœºèµ‹å€¼çš„
     public void show1(Student this){
         System.out.println("this: " + this);
         System.out.println(name + ", "
                 + age + ", " + teacherName);
 
 
-        //µ÷ÓÃÆäËû·½·¨
+        //è°ƒç”¨å…¶ä»–æ–¹æ³•
         this.show2();
     }
 
@@ -29,6 +29,6 @@ public class Student {
     }
 
     public static void method(){
-        System.out.println("¾²Ì¬·½·¨");
+        System.out.println("é™æ€æ–¹æ³•");
     }
 }

@@ -16,7 +16,7 @@ public class Student {
     }
 
     /**
-     * 获取
+     * 鑾峰彇
      * @return name
      */
     public String getName() {
@@ -24,7 +24,7 @@ public class Student {
     }
 
     /**
-     * 设置
+     * 璁剧疆
      * @param name
      */
     public void setName(String name) {
@@ -32,7 +32,7 @@ public class Student {
     }
 
     /**
-     * 获取
+     * 鑾峰彇
      * @return age
      */
     public int getAge() {
@@ -40,7 +40,7 @@ public class Student {
     }
 
     /**
-     * 设置
+     * 璁剧疆
      * @param age
      */
     public void setAge(int age) {

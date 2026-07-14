@@ -12,7 +12,7 @@ public class Maintainer extends Employee{
 
     @Override
     public void work() {
-        System.out.println("Î¬»¤×¨Ô±ÕıÔÚÎ¬»¤Ò»Ğ©¶«Î÷");
+        System.out.println("ç»´æŠ¤ä¸“å‘˜æ­£åœ¨ç»´æŠ¤ä¸€äº›ä¸œè¥¿");
     }
 
 }

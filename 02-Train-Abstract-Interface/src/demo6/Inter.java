@@ -2,6 +2,6 @@ package demo6;
 
 public interface Inter {
     public static void show(){
-        System.out.println("Inter½Ó¿ÚÖĞµÄ¾²Ì¬·½·¨");
+        System.out.println("Interæ¥å£ä¸­çš„é™æ€æ–¹æ³•");
     }
 }

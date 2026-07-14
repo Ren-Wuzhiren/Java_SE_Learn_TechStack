@@ -10,11 +10,11 @@ public class PingPongSporter extends Sporter implements English{
 
     @Override
     public void speakEnglish() {
-        System.out.println("乒乓球运动员在说英语");
+        System.out.println("涔掍箵鐞冭繍鍔ㄥ憳鍦ㄨ鑻辫");
     }
 
     @Override
     public void study() {
-        System.out.println("乒乓球运动员在学打乒乓球");
+        System.out.println("涔掍箵鐞冭繍鍔ㄥ憳鍦ㄥ鎵撲箳涔撶悆");
     }
 }

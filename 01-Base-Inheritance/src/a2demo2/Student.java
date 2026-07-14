@@ -3,7 +3,7 @@ package a2demo2;
 public class Student extends tlias{
     private String className;
     public void fillForm(){
-        System.out.println("ÌîĞ´Ìı¿Î·´À¡");
+        System.out.println("å¡«å†™å¬è¯¾åé¦ˆ");
     }
 
     public Student() {

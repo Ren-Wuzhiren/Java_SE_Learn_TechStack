@@ -11,6 +11,6 @@ public class BasketballSporter extends Sporter{
 
     @Override
     public void study() {
-        System.out.println("ÀºÇòÔË¶¯Ô±ÔÚÑ§Ï°´òÀºÇò");
+        System.out.println("ç¯®çƒè¿åŠ¨å‘˜åœ¨å­¦ä¹ æ‰“ç¯®çƒ");
     }
 }

@@ -3,13 +3,13 @@ package searchCode;
 public class binarySearchDemo2 {
     public static void main(String[] args) {
         /*
-            ·Ö¿é²éÕÒ
-            ºËĞÄË¼Ïë£º
-                ¿éÄÚÎŞĞò£¬¿é¼äÓĞĞò
-            ÊµÏÖ²½Öè£º
-                1.´´½¨Êı×éblockArr´æ·ÅÃ¿Ò»¸ö¿é¶ÔÏóµÄĞÅÏ¢
-                2.ÏÈ²éÕÒblockArrÈ·¶¨Òª²éÕÒµÄÊı¾İÊôÓÚÄÄÒ»¿é
-                3.ÔÙµ¥¶À±éÀúÕâÒ»¿éÊı¾İ¼´¿É
+            åˆ†å—æŸ¥æ‰¾
+            æ ¸å¿ƒæ€æƒ³ï¼š
+                å—å†…æ— åºï¼Œå—é—´æœ‰åº
+            å®ç°æ­¥éª¤ï¼š
+                1.åˆ›å»ºæ•°ç»„blockArrå­˜æ”¾æ¯ä¸€ä¸ªå—å¯¹è±¡çš„ä¿¡æ¯
+                2.å…ˆæŸ¥æ‰¾blockArrç¡®å®šè¦æŸ¥æ‰¾çš„æ•°æ®å±äºå“ªä¸€å—
+                3.å†å•ç‹¬éå†è¿™ä¸€å—æ•°æ®å³å¯
         */
 
         int[] arr = {16, 5, 9, 12, 21, 18,
@@ -31,45 +31,45 @@ public class binarySearchDemo2 {
     }
 
     public static int getIndex(int num, int[] arr, Block1[] block1Arr){
-        //ÎÒÒª¸ÉÊ²Ã´£¿ÎÒÒªÄÃµ½Êı×éarrÀïµÄË÷Òı
-        //ÎÒĞèÒªÊ²Ã´£¿ÎÒĞèÒª²âÊÔÑùÀınum, Êı×éarrºÍ¿éÊı×éblockArr
+        //æˆ‘è¦å¹²ä»€ä¹ˆï¼Ÿæˆ‘è¦æ‹¿åˆ°æ•°ç»„arré‡Œçš„ç´¢å¼•
+        //æˆ‘éœ€è¦ä»€ä¹ˆï¼Ÿæˆ‘éœ€è¦æµ‹è¯•æ ·ä¾‹num, æ•°ç»„arrå’Œå—æ•°ç»„blockArr
 
-        //ÎÒÒªÀûÓÃfindBlock1IndexÄÃµ½block1Index
+        //æˆ‘è¦åˆ©ç”¨findBlock1Indexæ‹¿åˆ°block1Index
         int block1Index = findBlock1Index(num, block1Arr);
 
-        //ÎÒÒª¶Ôblock1Index×öÅĞ¶Ï
+        //æˆ‘è¦å¯¹block1Indexåšåˆ¤æ–­
         if(block1Index == -1){
-            //±íÊ¾num²»ÔÚÊı×éarrÀï
+            //è¡¨ç¤ºnumä¸åœ¨æ•°ç»„arré‡Œ
             return -1;
         }
 
-        //ÎÒÒªÀûÓÃ¿éÊı×éÄÃµ½startIndexºÍendIndex»®¶¨Êı×é·¶Î§
+        //æˆ‘è¦åˆ©ç”¨å—æ•°ç»„æ‹¿åˆ°startIndexå’ŒendIndexåˆ’å®šæ•°ç»„èŒƒå›´
         int startIndex = block1Arr[block1Index].getStartIndex();
         int endIndex = block1Arr[block1Index].getEndIndex();
 
-        //×îºóÎÒÒª±éÀúÊı×éarr, Èç¹ûÎÒµÄnum == arr[i], ÎÒ¾Í°ÑarrË÷Òı·µ»Ø
+        //æœ€åæˆ‘è¦éå†æ•°ç»„arr, å¦‚æœæˆ‘çš„num == arr[i], æˆ‘å°±æŠŠarrç´¢å¼•è¿”å›
         for (int i = startIndex; i <= endIndex; i++) {
             if(arr[i] == num){
                 return i;
             }
         }
 
-        //Èç¹ûÎÒ¸ù±¾Ã»ÕÒ×ÅÎÒ¾Í·µ»Ø-1
+        //å¦‚æœæˆ‘æ ¹æœ¬æ²¡æ‰¾ç€æˆ‘å°±è¿”å›-1
         return -1;
     }
 
     public static int findBlock1Index(int num, Block1[] block1Arr){
-        //ÎÒÒª¸ÉÊ²Ã´£¿ÎÒÒªÄÃµ½¿éË÷Òı
-        //ÎÒĞèÒªÊ²Ã´£¿ĞèÒª±È½ÏµÄ²âÊÔÑùÀınumºÍ¿éÊı×éblockArr
+        //æˆ‘è¦å¹²ä»€ä¹ˆï¼Ÿæˆ‘è¦æ‹¿åˆ°å—ç´¢å¼•
+        //æˆ‘éœ€è¦ä»€ä¹ˆï¼Ÿéœ€è¦æ¯”è¾ƒçš„æµ‹è¯•æ ·ä¾‹numå’Œå—æ•°ç»„blockArr
         for (int i = 0; i < block1Arr.length; i++) {
-            //Èç¹ûnumĞ¡ÓÚµÈÓÚBlock1µÄÆäÖĞÒ»¸ö±äÁ¿µÄmaxÖµ
+            //å¦‚æœnumå°äºç­‰äºBlock1çš„å…¶ä¸­ä¸€ä¸ªå˜é‡çš„maxå€¼
             if (num <= block1Arr[i].getMax()){
-                //ÄÇÃ´ÎÒ¾Í¿ÉÒÔ·µ»Ø¿éµÄË÷Òı
+                //é‚£ä¹ˆæˆ‘å°±å¯ä»¥è¿”å›å—çš„ç´¢å¼•
                 return i;
             }
         }
 
-        //Èç¹û³¬¹ı×îºóÒ»¸ö¿éµÄ×î´óÖµ£¬»¹Ã»ÕÒµ½¾Í·µ»Ø-1
+        //å¦‚æœè¶…è¿‡æœ€åä¸€ä¸ªå—çš„æœ€å¤§å€¼ï¼Œè¿˜æ²¡æ‰¾åˆ°å°±è¿”å›-1
         return -1;
     }
 }
@@ -90,7 +90,7 @@ class Block1 {
     }
 
     /**
-     * »ñÈ¡
+     * è·å–
      * @return max
      */
     public int getMax() {
@@ -98,7 +98,7 @@ class Block1 {
     }
 
     /**
-     * ÉèÖÃ
+     * è®¾ç½®
      * @param max
      */
     public void setMax(int max) {
@@ -106,7 +106,7 @@ class Block1 {
     }
 
     /**
-     * »ñÈ¡
+     * è·å–
      * @return startIndex
      */
     public int getStartIndex() {
@@ -114,7 +114,7 @@ class Block1 {
     }
 
     /**
-     * ÉèÖÃ
+     * è®¾ç½®
      * @param startIndex
      */
     public void setStartIndex(int startIndex) {
@@ -122,7 +122,7 @@ class Block1 {
     }
 
     /**
-     * »ñÈ¡
+     * è·å–
      * @return endIndex
      */
     public int getEndIndex() {
@@ -130,7 +130,7 @@ class Block1 {
     }
 
     /**
-     * ÉèÖÃ
+     * è®¾ç½®
      * @param endIndex
      */
     public void setEndIndex(int endIndex) {

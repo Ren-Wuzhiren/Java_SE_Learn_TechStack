@@ -10,11 +10,11 @@ public class PingPongCoach extends Coach implements English{
 
     @Override
     public void teach() {
-        System.out.println("Æ¹ÅÒÇò½ÌÁ·ÔÚ½ÌÈçºÎ´òÆ¹ÅÒÇò");
+        System.out.println("ä¹’ä¹“çƒæ•™ç»ƒåœ¨æ•™å¦‚ä½•æ‰“ä¹’ä¹“çƒ");
     }
 
     @Override
     public void speakEnglish() {
-        System.out.println("Æ¹ÅÒÇò½ÌÁ·ÔÚËµÓ¢Óï");
+        System.out.println("ä¹’ä¹“çƒæ•™ç»ƒåœ¨è¯´è‹±è¯­");
     }
 }

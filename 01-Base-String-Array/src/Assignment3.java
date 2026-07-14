@@ -1,13 +1,13 @@
 public class Assignment3 {
     public static void main(String[] args) {
         /*
-            Çë¶¨ÒåÒ»¸ö·½·¨ÓÃÓÚÅĞ¶ÏÒ»¸ö×Ö·û´®ÊÇ·ñÊÇ¶Ô³ÆµÄ×Ö·û´®
-            ²¢ÔÚÖ÷·½·¨ÖĞ²âÊÔ·½·¨
-            ÀıÈç£º"abcba"¡¢"ÉÏº£×ÔÀ´Ë®À´×Ôº£ÉÏ"¾ùÎª¶Ô³Æ×Ö·û´®¡£
+            è¯·å®šä¹‰ä¸€ä¸ªæ–¹æ³•ç”¨äºåˆ¤æ–­ä¸€ä¸ªå­—ç¬¦ä¸²æ˜¯å¦æ˜¯å¯¹ç§°çš„å­—ç¬¦ä¸²
+            å¹¶åœ¨ä¸»æ–¹æ³•ä¸­æµ‹è¯•æ–¹æ³•
+            ä¾‹å¦‚ï¼š"abcba"ã€"ä¸Šæµ·è‡ªæ¥æ°´æ¥è‡ªæµ·ä¸Š"å‡ä¸ºå¯¹ç§°å­—ç¬¦ä¸²ã€‚
         */
 
         String str1 = "abcba";
-        String str2 = "ÉÏº£×ÔÀ´Ë®À´×Ôº£ÉÏ";
+        String str2 = "ä¸Šæµ·è‡ªæ¥æ°´æ¥è‡ªæµ·ä¸Š";
         boolean b1 = testStr(str1);
         boolean b2 = testStr(str2);
         System.out.println(b1);
@@ -16,20 +16,20 @@ public class Assignment3 {
     }
 
     public static boolean testStr(String str){
-        // 1.·Ç¿ÕÅĞ¶Ï£ºÎªÁË³ÌĞòµÄ½¡×³£¬Èç¹û´«µİµÄÊÇ¿ÕÖµ£¬·µ»Øfalse
+        // 1.éç©ºåˆ¤æ–­ï¼šä¸ºäº†ç¨‹åºçš„å¥å£®ï¼Œå¦‚æœä¼ é€’çš„æ˜¯ç©ºå€¼ï¼Œè¿”å›false
         if(str == null){
             return false;
         }
 
-        // 2¡¢½«×Ö·û´®×ª»»ÎªStringBuilderÀàĞÍ
+        // 2ã€å°†å­—ç¬¦ä¸²è½¬æ¢ä¸ºStringBuilderç±»å‹
         StringBuilder sb = new StringBuilder(str);
 
-        // 3.µ÷ÓÃStringBuilderµÄreverse()·½·¨½«×Ö·û´®·´×ª¡£
-        // ·´×ª£¬ÔÙ×ª³ÉString
+        // 3.è°ƒç”¨StringBuilderçš„reverse()æ–¹æ³•å°†å­—ç¬¦ä¸²åè½¬ã€‚
+        // åè½¬ï¼Œå†è½¬æˆString
         String reStr = sb.reverse().toString();
 
-        // ±È½ÏÓëÔ­×Ö·û´®ÊÇ·ñÏàµÈ
-        // ÏàµÈ·µ»Øtrue£¬²»ÏàµÈ·µ»Øfalse£¬ÕıºÃÓëequalsµÄ·µ»ØÖµÒ»ÖÂ£¬Ö±½Ó·µ»Ø¼´¿É¡£
+        // æ¯”è¾ƒä¸åŸå­—ç¬¦ä¸²æ˜¯å¦ç›¸ç­‰
+        // ç›¸ç­‰è¿”å›trueï¼Œä¸ç›¸ç­‰è¿”å›falseï¼Œæ­£å¥½ä¸equalsçš„è¿”å›å€¼ä¸€è‡´ï¼Œç›´æ¥è¿”å›å³å¯ã€‚
         return reStr.equals(str);
     }
 }

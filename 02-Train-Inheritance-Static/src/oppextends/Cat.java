@@ -2,6 +2,6 @@ package oppextends;
 
 public class Cat extends Animal{
     public void catchMouse(){
-        System.out.println("Ã¨ÔÚ×¥ÀÏÊó");
+        System.out.println("çŒ«åœ¨æŠ“è€é¼ ");
     }
 }

@@ -2,10 +2,10 @@ package polymorphism02;
 
 public class Animal {
     /*
-        ÊôĞÔ£º
-        ÄêÁä£¬ÑÕÉ«
-        ĞĞÎª:
-        eat(String something)(something±íÊ¾³ÔµÄ¶«Î÷)
+        å±æ€§ï¼š
+        å¹´é¾„ï¼Œé¢œè‰²
+        è¡Œä¸º:
+        eat(String something)(somethingè¡¨ç¤ºåƒçš„ä¸œè¥¿)
     */
 
     private int age;
@@ -37,6 +37,6 @@ public class Animal {
     }
 
     public void eat(String sth){
-        System.out.println("¶¯ÎïÔÚ³Ô" + sth);
+        System.out.println("åŠ¨ç‰©åœ¨åƒ" + sth);
     }
 }

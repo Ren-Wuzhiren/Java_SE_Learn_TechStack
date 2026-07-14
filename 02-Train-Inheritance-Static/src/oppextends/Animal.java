@@ -2,10 +2,10 @@ package oppextends;
 
 public class Animal {
     public void eat(){
-        System.out.println("³Ô¶«Î÷");
+        System.out.println("åƒä¸œè¥¿");
     }
 
     public void drink(){
-        System.out.println("ºÈË®");
+        System.out.println("å–æ°´");
     }
 }

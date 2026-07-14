@@ -1,16 +1,16 @@
 public class User {
-    //ÊôĞÔ
+    //å±æ€§
     private String username;
     private String password;
     private String email;
     private String gender;
     private int age;
 
-    //¿Õ²Î
+    //ç©ºå‚
     public User() {
     }
     
-    //´øÈ«²¿²ÎÊıµÄ¹¹Ôì
+    //å¸¦å…¨éƒ¨å‚æ•°çš„æ„é€ 
     public User(String username, String password, String email, String gender, int age) {
         this.username = username;
         this.password = password;

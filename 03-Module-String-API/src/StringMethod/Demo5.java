@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 public class Demo5 {
     public static void main(String[] args) {
-        //¼üÅÌÂ¼ÈëÒ»¸ö×Ö·û´®£¬Í³¼Æ¸Ã×Ö·û´®ÖĞ´óĞ´×ÖÄ¸×Ö·û£¬Ğ¡Ğ´×ÖÄ¸×Ö·û£¬Êı×Ö×Ö·û³öÏÖµÄ´ÎÊı(²»¿¼ÂÇÆäËû×Ö·û)
+        //é”®ç›˜å½•å…¥ä¸€ä¸ªå­—ç¬¦ä¸²ï¼Œç»Ÿè®¡è¯¥å­—ç¬¦ä¸²ä¸­å¤§å†™å­—æ¯å­—ç¬¦ï¼Œå°å†™å­—æ¯å­—ç¬¦ï¼Œæ•°å­—å­—ç¬¦å‡ºç°çš„æ¬¡æ•°(ä¸è€ƒè™‘å…¶ä»–å­—ç¬¦)
         Scanner sc = new Scanner(System.in);
         int big = 0, small = 0, num = 0;
         String data = sc.next();
@@ -20,8 +20,8 @@ public class Demo5 {
             }
         }
 
-        System.out.println("Ğ¡Ğ´" + small);
-        System.out.println("´óĞ´" + big);
-        System.out.println("Êı×Ö" + num);
+        System.out.println("å°å†™" + small);
+        System.out.println("å¤§å†™" + big);
+        System.out.println("æ•°å­—" + num);
     }
 }

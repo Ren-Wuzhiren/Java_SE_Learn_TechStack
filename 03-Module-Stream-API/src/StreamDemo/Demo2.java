@@ -17,11 +17,11 @@ public class Demo2 {
         //skip
 
         ArrayList<String> list1 = new ArrayList<>();
-        list1.add("ÉÀÑî");
-        list1.add("Ó£Á§");
-        list1.add("ÒÁÂå");
-        list1.add("ºÉçê");
-        list1.add("Â¶Â¶æ«");
+        list1.add("è¡«æ¨");
+        list1.add("æ¨±ç’ƒ");
+        list1.add("ä¼Šæ´›");
+        list1.add("è·ç€");
+        list1.add("éœ²éœ²å¨…");
 
         ArrayList<String> list2 = new ArrayList<>();
 

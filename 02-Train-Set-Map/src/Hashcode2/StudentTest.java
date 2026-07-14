@@ -7,29 +7,29 @@ import java.util.LinkedHashSet;
 public class StudentTest {
     public static void main(String[] args) {
         /*
-            °¸ÀıĞèÇó:
-                - ´´½¨Ò»¸ö´æ´¢Ñ§Éú¶ÔÏóµÄ¼¯ºÏ£¬´æ´¢¶à¸öÑ§Éú¶ÔÏó£¬Ê¹ÓÃ³ÌĞòÊµÏÖÔÚ¿ØÖÆÌ¨±éÀú¸Ã¼¯ºÏ
-                - ÒªÇó£ºÑ§Éú¶ÔÏóµÄ³ÉÔ±±äÁ¿ÖµÏàÍ¬£¬ÎÒÃÇ¾ÍÈÏÎªÊÇÍ¬Ò»¸ö¶ÔÏó
+            æ¡ˆä¾‹éœ€æ±‚:
+                - åˆ›å»ºä¸€ä¸ªå­˜å‚¨å­¦ç”Ÿå¯¹è±¡çš„é›†åˆï¼Œå­˜å‚¨å¤šä¸ªå­¦ç”Ÿå¯¹è±¡ï¼Œä½¿ç”¨ç¨‹åºå®ç°åœ¨æ§åˆ¶å°éå†è¯¥é›†åˆ
+                - è¦æ±‚ï¼šå­¦ç”Ÿå¯¹è±¡çš„æˆå‘˜å˜é‡å€¼ç›¸åŒï¼Œæˆ‘ä»¬å°±è®¤ä¸ºæ˜¯åŒä¸€ä¸ªå¯¹è±¡
         */
 
-        //´òÓ¡ËÄ¸öÑ§Éú¶ÔÏó
+        //æ‰“å°å››ä¸ªå­¦ç”Ÿå¯¹è±¡
         Student s1 = new Student("ESTP", 20);
         Student s2 = new Student("ISTP", 19);
         Student s3 = new Student("ENTP", 18);
         Student s4 = new Student("INTP", 19);
         Student s5 = new Student("ISTP", 19);
 
-        //´´½¨¼¯ºÏ¶ÔÏó
+        //åˆ›å»ºé›†åˆå¯¹è±¡
         LinkedHashSet<Student> lhs = new LinkedHashSet<>();
 
-        //Ìí¼ÓÔªËØ
+        //æ·»åŠ å…ƒç´ 
         System.out.println(lhs.add(s4));
         System.out.println(lhs.add(s3));
         System.out.println(lhs.add(s2));
         System.out.println(lhs.add(s1));
         System.out.println(lhs.add(s5));
 
-        //´òÓ¡ÔªËØ
+        //æ‰“å°å…ƒç´ 
         System.out.println(lhs);
 
     }

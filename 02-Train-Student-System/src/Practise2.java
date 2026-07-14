@@ -2,18 +2,18 @@ import java.util.ArrayList;
 
 public class Practise2 {
     public static void main(String[] args) {
-        //创建一个存储字符串的集合，存储3个字符串元素，使用程序实现在控制台遍历该集合
+        //鍒涘缓涓�涓瓨鍌ㄥ瓧绗︿覆鐨勯泦鍚堬紝瀛樺偍3涓瓧绗︿覆鍏冪礌锛屼娇鐢ㄧ▼搴忓疄鐜板湪鎺у埗鍙伴亶鍘嗚闆嗗悎
 
-        //1.创建集合
+        //1.鍒涘缓闆嗗悎
         ArrayList<String> list = new ArrayList<>();
 
-        //2.添加元素
+        //2.娣诲姞鍏冪礌
         list.add("vagina");
         list.add("penis");
         list.add("dick");
         list.add("condom");
 
-        //3.遍历
+        //3.閬嶅巻
         System.out.print("[");
         for (int i = 0; i < list.size(); i++) {
             if(i == list.size() - 1){
