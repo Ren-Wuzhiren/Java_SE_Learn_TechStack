@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <!-- 顶层聚合父工程坐标 -->
+  <groupId>com.javademo</groupId>
+  <artifactId>javase-demo-collection</artifactId>
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- 关键：聚合工程必须pom打包 -->
+  <packaging>pom</packaging>
+
+  <!-- 全局统一配置，所有子模块自动继承 -->
+  <properties>
+    <maven.compiler.source>17</maven.compiler.source>
+    <maven.compiler.target>17</maven.compiler.target>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <junit.version>5.10.0</junit.version>
+  </properties>
+
+  <dependencyManagement>
+    <dependencies>
+      <dependency>
+        <groupId>org.junit.jupiter</groupId>
+        <artifactId>junit-jupiter</artifactId>
+        <version>${junit.version}</version>
+        <scope>test</scope>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
+
+  <!-- 后续转换完子模块，在这里注册模块 -->
+  <modules>
+    <module>01-Base-Class-Object</module>
+    <module>01-Base-Inheritance</module>
+    <module>01-Base-String-Array</module>
+    <module>01-Base-Variables-Operators</module>
+    <module>02-Train-API-Practice</module>
+    <module>02-Train-Abstract-Interface</module>
+    <module>02-Train-Algorithm-Lambda</module>
+    <module>02-Train-Collection-List</module>
+    <module>02-Train-Encapsulation</module>
+    <module>02-Train-Inheritance-Static</module>
+    <module>02-Train-Methods</module>
+    <module>02-Train-Object-Array</module>
+    <module>02-Train-Polymorphism</module>
+    <module>02-Train-Set-Map</module>
+    <module>02-Train-String-Basics</module>
+    <module>02-Train-String-Creation</module>
+    <module>02-Train-Student-System</module>
+    <module>03-Module-Annotation-Reflection</module>
+    <module>03-Module-Array-Math-Date</module>
+    <module>03-Module-Exception</module>
+    <module>03-Module-IO-Stream</module>
+    <module>03-Module-Stream-API</module>
+    <module>03-Module-String-API</module>
+  </modules>
+</project>

@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="Encoding" defaultCharsetForPropertiesFiles="UTF-8">
+  <component name="Encoding" native2AsciiForPropertiesFiles="true" defaultCharsetForPropertiesFiles="UTF-8">
+    <file url="file://$PROJECT_DIR$/01-Base-Class-Object/src/Coder.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/01-Base-Class-Object/src/ManageCoderTest.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/01-Base-Class-Object/src/Manager.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/01-Base-Class-Object/src/Person.java" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/01-Base-Class-Object/src/PhoneTest_1.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/01-Base-Class-Object/src/Phone_1.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/01-Base-Class-Object/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/01-Base-Class-Object/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/01-Base-Inheritance/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/01-Base-Inheritance/src/main/java/a1demo1/AdminStaff.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/01-Base-Inheritance/src/main/java/a1demo1/Buyer.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/01-Base-Inheritance/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/01-Base-String-Array/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/01-Base-String-Array/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/01-Base-Variables-Operators/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/01-Base-Variables-Operators/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-API-Practice/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-API-Practice/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Abstract-Interface/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Abstract-Interface/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Algorithm-Lambda/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Algorithm-Lambda/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Collection-List/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Collection-List/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Encapsulation/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Encapsulation/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Inheritance-Static/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Inheritance-Static/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Methods/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Methods/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Object-Array/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Object-Array/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Polymorphism/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Polymorphism/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Set-Map/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Set-Map/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-String-Basics/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-String-Basics/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-String-Creation/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-String-Creation/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Student-System/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-Train-Student-System/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/03-Module-Annotation-Reflection/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/03-Module-Annotation-Reflection/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/03-Module-Array-Math-Date/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/03-Module-Array-Math-Date/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/03-Module-Exception/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/03-Module-Exception/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/03-Module-IO-Stream/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/03-Module-IO-Stream/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/03-Module-Stream-API/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/03-Module-Stream-API/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/03-Module-String-API/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/03-Module-String-API/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
     <file url="PROJECT" charset="UTF-8" />
   </component>
 </project>
