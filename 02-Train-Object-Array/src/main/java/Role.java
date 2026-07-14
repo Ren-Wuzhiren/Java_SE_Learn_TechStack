@@ -23,7 +23,7 @@ public class Role {
     private char gender;
     private String face;
 
-    String[] boyfaces= {"风流俊雅","气宇轩昂","相貌英俊","五官端正","相貌平平","一塌糊涂","面目狰狞"};
+    String[] maleAppearances= {"风流俊雅","气宇轩昂","相貌英俊","五官端正","相貌平平","一塌糊涂","面目狰狞"};
     String[] femaleAppearances ={"美奂绝伦","沉鱼落雁","婷婷玉立","身材娇好","相貌平平","相貌简陋","惨不忍睹"};
 
     //attack 攻击描述：
@@ -77,9 +77,9 @@ public class Role {
 
         //长相随机
         if(gender == '男'){
-            //从boyfaces里随机长相
-            int index = random.nextInt(boyfaces.length);
-            this.face = boyfaces[index];
+            //从maleAppearances里随机长相
+            int index = random.nextInt(maleAppearances.length);
+            this.face = maleAppearances[index];
         }else if(gender == '女'){
             //从femaleAppearances里随机长相
             int index = random.nextInt(femaleAppearances.length);
