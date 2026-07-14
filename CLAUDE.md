@@ -42,43 +42,45 @@ findstr /s /m "public static void main" *.java
 
 ## 项目结构
 
-项目按学习阶段分为三类：Assignment（基础作业）、Practise（专项练习）、Module（专题模块）。
+项目按学习阶段分为三类，采用统一三段式命名：01-Base（基础作业）、02-Train（专项练习）、03-Module（专题模块）。
 
-### Assignment 系列（基础作业）
-- `Assignment` - 入门练习
-- `Assignment8` - OOP 基础（GirlFriend, Phone, Manager, Coder 类练习）
-- `Assignment10` - API 练习
-- `Assignment13` - 继承体系（Employee/Teacher/Lecturer）
+### 01-Base 系列（基础作业）
+- `01-Base-Assignment` - 入门练习
+- `01-Base-OOP-Basic` - OOP 基础（GirlFriend, Phone, Manager, Coder 类练习）
+- `01-Base-API-Practice` - API 练习
+- `01-Base-Inheritance-System` - 继承体系（Employee/Teacher/Lecturer）
 
-### Practise 系列（专项练习）
-- `Practise7-11` - 基础语法、学生管理系统
-- `Practise12` - Static 关键字、继承（oppextends 包：Animal/Dog/Cat 体系）
-- `Practise13opp-polymorphism` - 多态（polymorphism01-03 包）
-- `Practise14opp-abstract` - 抽象类与接口、内部类
-- `Practise21` - Lambda 表达式、排序算法（冒泡/选择/插入/快速）、查找算法（二分/分块）
+### 02-Train 系列（专项练习）
+- `02-Train-Syntax-Basic` - 基础语法、学生管理系统
+- `02-Train-Static-Inheritance` - Static 关键字、继承（oppextends 包：Animal/Dog/Cat 体系）
+- `02-Train-Polymorphism` - 多态（polymorphism01-03 包）
+- `02-Train-Abstract-Interface` - 抽象类与接口、内部类
+- `02-Train-Encapsulation` - 封装（Phone, User 类练习）
+- `02-Train-String-Creation` - 字符串创建与操作
+- `02-Train-Algorithm-Lambda` - Lambda 表达式、排序算法（冒泡/选择/插入/快速）、查找算法（二分/分块）
   - `LambdaDemo/` - Lambda 语法、函数式接口
   - `sortCode/` - BubbleDemo, QuickSortDemo, InsertDemo, SelectionDemo
   - `searchCode/` - binarySearchDemo, blockSearchDemo, basicSearchDemo
-- `Practise22` - 集合框架基础
+- `02-Train-Collection-Basic` - 集合框架基础
   - `Collection/` - Collection 接口通用方法、Iterator
   - `List/` - ArrayList/LinkedList 操作
-- `Practise23` - 高级集合
+- `02-Train-Collection-Advanced` - 高级集合
   - `TreeSet/` - TreeSet 排序、Comparable/Comparator
   - `Map/` - HashMap 操作、三种遍历方式
   - `HashTable/` - HashTable 与 HashMap 区别
   - `Hashcode/` - hashCode() 和 equals() 原理
 
-### Module 系列（专题模块）
-- `Module13` - 异常处理（ExceptionDemo）
-- `Module14` - String 类方法（Demo1-5：字符串操作、StringBuilder/StringBuffer）
-- `Module15` - 常用工具类（Arrays, Math, LocalDate）
-- `Module21` - 文件 IO 操作
+### 03-Module 系列（专题模块）
+- `03-Module-Exception` - 异常处理（ExceptionDemo）
+- `03-Module-String-API` - String 类方法（Demo1-5：字符串操作、StringBuilder/StringBuffer）
+- `03-Module-Array-Math-Date` - 常用工具类（Arrays, Math, LocalDate）
+- `03-Module-IO-Stream` - 文件 IO 操作
   - `fileDemo1-4.java` - File 类的文件和目录操作
   - `inputStream.java`, `outputStream.java` - 字节流
   - `PictureDemo1.java` - 图片文件读写
   - `Person.java` - 对象序列化
-- `Module24` - Stream API（Demo1-2：filter/map/sorted/forEach/collect）
-- `Module25` - 反射与注解
+- `03-Module-Stream-API` - Stream API（Demo1-2：filter/map/sorted/forEach/collect）
+- `03-Module-Annotation-Reflection` - 反射与注解
   - `reflect/reflectDemo1-7.java` - 获取 Class 对象、构造方法、成员变量、方法调用
   - `Annotation/` - 自定义注解、注解解析
 
@@ -86,43 +88,44 @@ findstr /s /m "public static void main" *.java
 
 | 技术领域 | 知识点 | 对应模块 | 关键文件 |
 |---------|--------|---------|----------|
-| **面向对象** | 继承 | Practise12 | oppextends/Animal.java |
-| | 多态 | Practise13opp-polymorphism | polymorphism01/Person.java |
-| | 抽象类 | Practise14opp-abstract | demo1/Animal.java |
-| | 接口 | Practise14opp-abstract | demo1/Swim.java |
-| **集合框架** | List | Practise22 | List/ListDemo1.java |
-| | Set | Practise23 | TreeSet/TreeSetDemo1.java |
-| | Map | Practise23 | Map/MapDemo1.java |
-| **函数式编程** | Lambda | Practise21 | LambdaDemo/LambdaDemo1.java |
-| | Stream | Module24 | StreamDemo/Demo1.java |
-| **文件IO** | File 类 | Module21 | fileDemo1.java |
-| | 字节流 | Module21 | inputStream.java |
-| | 序列化 | Module21 | Person.java |
-| **高级特性** | 反射 | Module25 | reflect/reflectDemo1.java |
-| | 注解 | Module25 | Annotation/annotatedDemo1.java |
-| **算法** | 排序 | Practise21 | sortCode/BubbleDemo.java |
-| | 查找 | Practise21 | searchCode/binarySearchDemo1.java |
+| **面向对象** | 继承 | 02-Train-Static-Inheritance | oppextends/Animal.java |
+| | 多态 | 02-Train-Polymorphism | polymorphism01/Person.java |
+| | 抽象类 | 02-Train-Abstract-Interface | demo1/Animal.java |
+| | 接口 | 02-Train-Abstract-Interface | demo1/Swim.java |
+| | 封装 | 02-Train-Encapsulation | Phone.java |
+| **集合框架** | List | 02-Train-Collection-Basic | List/ListDemo1.java |
+| | Set | 02-Train-Collection-Advanced | TreeSet/TreeSetDemo1.java |
+| | Map | 02-Train-Collection-Advanced | Map/MapDemo1.java |
+| **函数式编程** | Lambda | 02-Train-Algorithm-Lambda | LambdaDemo/LambdaDemo1.java |
+| | Stream | 03-Module-Stream-API | StreamDemo/Demo1.java |
+| **文件IO** | File 类 | 03-Module-IO-Stream | fileDemo1.java |
+| | 字节流 | 03-Module-IO-Stream | inputStream.java |
+| | 序列化 | 03-Module-IO-Stream | Person.java |
+| **高级特性** | 反射 | 03-Module-Annotation-Reflection | reflect/reflectDemo1.java |
+| | 注解 | 03-Module-Annotation-Reflection | Annotation/annotatedDemo1.java |
+| **算法** | 排序 | 02-Train-Algorithm-Lambda | sortCode/BubbleDemo.java |
+| | 查找 | 02-Train-Algorithm-Lambda | searchCode/binarySearchDemo1.java |
 
 ## 学习路径
 
 ### 阶段一：Java 基础（2-3周）
-- **目标模块**：Assignment 全部
+- **目标模块**：01-Base 全部
 - **核心内容**：变量、数据类型、流程控制、数组、方法
 
 ### 阶段二：面向对象与集合（3-4周）
-- **学习顺序**：Practise12 → Practise13 → Practise14 → Practise21 → Practise22 → Practise23
+- **学习顺序**：02-Train-Static-Inheritance → 02-Train-Polymorphism → 02-Train-Abstract-Interface → 02-Train-Algorithm-Lambda → 02-Train-Collection-Basic → 02-Train-Collection-Advanced
 - **重点难点**：
-  - Practise12: 继承、super 关键字、方法重写
-  - Practise13: 多态、向上转型、instanceof
-  - Practise14: 抽象类、接口多实现
-  - Practise21: Lambda 表达式、函数式接口
-  - Practise22-23: ArrayList/LinkedList、HashSet/HashMap
+  - 02-Train-Static-Inheritance: 继承、super 关键字、方法重写
+  - 02-Train-Polymorphism: 多态、向上转型、instanceof
+  - 02-Train-Abstract-Interface: 抽象类、接口多实现
+  - 02-Train-Algorithm-Lambda: Lambda 表达式、函数式接口
+  - 02-Train-Collection-Basic/Advanced: ArrayList/LinkedList、HashSet/HashMap
 
 ### 阶段三：高级特性（3-4周）
-- **目标模块**：Module21（IO流）、Module24（Stream API）、Module25（反射+注解）
+- **目标模块**：03-Module-IO-Stream（IO流）、03-Module-Stream-API（Stream API）、03-Module-Annotation-Reflection（反射+注解）
 - **实战方向**：
-  - 用 Stream 处理文件数据（结合 Module21 + Module24）
-  - 用注解 + 反射实现简单测试框架（Module25）
+  - 用 Stream 处理文件数据（结合 03-Module-IO-Stream + 03-Module-Stream-API）
+  - 用注解 + 反射实现简单测试框架（03-Module-Annotation-Reflection）
 
 ## 代码特点
 
